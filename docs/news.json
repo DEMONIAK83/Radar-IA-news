@@ -1,0 +1,1202 @@
+[
+ {
+  "id": "https://www.theverge.com/?p=1055420",
+  "title": "Researchers derailed AI cyberattacks with video games",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+  "source": "The Verge IA",
+  "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers lef",
+  "date": "2026-12-12T19:13:02+00:00"
+ },
+ {
+  "id": "https://www.theverge.com/?p=1055225",
+  "title": "OpenAI’s new water and power numbers are missing the big picture",
+  "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+  "source": "The Verge IA",
+  "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours o",
+  "date": "2026-12-12T17:24:57+00:00"
+ },
+ {
+  "id": "https://www.theverge.com/?p=1055263",
+  "title": "AI fan films have none of their low-budget predecessors’ human charm",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+  "source": "The Verge IA",
+  "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the late",
+  "date": "2026-12-12T12:00:00+00:00"
+ },
+ {
+  "id": "https://www.theverge.com/?p=1055315",
+  "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+  "source": "The Verge IA",
+  "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, ",
+  "date": "2026-12-11T23:13:05+00:00"
+ },
+ {
+  "id": "https://www.theverge.com/?p=1054987",
+  "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+  "source": "The Verge IA",
+  "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can p",
+  "date": "2026-12-11T19:00:00+00:00"
+ },
+ {
+  "id": "https://www.technologyreview.com/?p=1152208",
+  "title": "Why dim software factories are the way forward",
+  "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+  "source": "MIT Technology Review IA",
+  "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxur",
+  "date": "2026-12-11T18:23:07+00:00"
+ },
+ {
+  "id": "https://www.theverge.com/?p=1054342",
+  "title": "The minimalist phones are starting to figure it out",
+  "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+  "source": "The Verge IA",
+  "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phon",
+  "date": "2026-12-11T15:00:00+00:00"
+ },
+ {
+  "id": "https://www.theverge.com/?p=1053803",
+  "title": "Meta’s Muse Charm is a little too cute",
+  "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+  "source": "The Verge IA",
+  "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]",
+  "date": "2026-12-11T13:00:00+00:00"
+ },
+ {
+  "id": "https://www.theverge.com/?p=1054194",
+  "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+  "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+  "source": "The Verge IA",
+  "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI",
+  "date": "2026-12-11T13:00:00+00:00"
+ },
+ {
+  "id": "https://www.theverge.com/?p=1054318",
+  "title": "After outcry, Chamberlain decides it doesn’t own your data",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+  "source": "The Verge IA",
+  "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it",
+  "date": "2026-12-11T09:07:13+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/training-swarms-part-2",
+  "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+  "link": "https://huggingface.co/blog/training-swarms-part-2",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-12-11T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/hf-s3ream",
+  "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+  "link": "https://huggingface.co/blog/hf-s3ream",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-12-11T00:00:00+00:00"
+ },
+ {
+  "id": "https://www.theverge.com/?p=1054113",
+  "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+  "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+  "source": "The Verge IA",
+  "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the updat",
+  "date": "2026-12-10T21:59:56+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+  "title": "The Open Data Behind Nemotron Models",
+  "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-12-10T19:15:09+00:00"
+ },
+ {
+  "id": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+  "title": "New updates to SynthID Detector",
+  "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+  "source": "Google AI",
+  "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+  "date": "2026-12-10T17:00:00+00:00"
+ },
+ {
+  "id": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+  "title": "Playground is expanding to more countries and languages around the world.",
+  "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+  "source": "Google AI",
+  "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+  "date": "2026-12-10T17:00:00+00:00"
+ },
+ {
+  "id": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+  "title": "Search Live adds new visual responses for your voice conversations.",
+  "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+  "source": "Google AI",
+  "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+  "date": "2026-12-10T17:00:00+00:00"
+ },
+ {
+  "id": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+  "title": "Our work with the Farm Bureau to support U.S. farmers",
+  "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+  "source": "Google AI",
+  "summary": "A barn in a grass field",
+  "date": "2026-12-10T16:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+  "title": "Training the next Olmo with Google Cloud TPUs",
+  "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-12-10T15:05:52+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/qvac/transcribepsy2",
+  "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+  "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-12-10T09:18:08+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/phonon-15-languages",
+  "title": "Phonon TTS now speaks 15 languages",
+  "link": "https://huggingface.co/blog/phonon-15-languages",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-12-10T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/color-speech",
+  "title": "Accelerating Color’s beta development with open models",
+  "link": "https://huggingface.co/blog/color-speech",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-12-10T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/evaleval-eu-ai-office",
+  "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+  "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-12-10T00:00:00+00:00"
+ },
+ {
+  "id": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+  "title": "Try your Google AI Ultra plan in eligible coding agents",
+  "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+  "source": "Google AI",
+  "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+  "date": "2026-12-09T22:30:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+  "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+  "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-12-09T19:14:53+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+  "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+  "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-12-09T17:04:49+00:00"
+ },
+ {
+  "id": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+  "title": "We’re co-designing an AI research assistant for policymakers.",
+  "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+  "source": "Google AI",
+  "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+  "date": "2026-12-09T17:00:00+00:00"
+ },
+ {
+  "id": "https://www.technologyreview.com/?p=1151901",
+  "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+  "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+  "source": "MIT Technology Review IA",
+  "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former ",
+  "date": "2026-12-09T14:54:05+00:00"
+ },
+ {
+  "id": "https://www.technologyreview.com/?p=1148896",
+  "title": "Fraud prevention as a catalyst for growth",
+  "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+  "source": "MIT Technology Review IA",
+  "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process o",
+  "date": "2026-12-09T14:22:13+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/recall-eval",
+  "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+  "link": "https://huggingface.co/blog/recall-eval",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-12-09T00:00:00+00:00"
+ },
+ {
+  "id": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+  "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+  "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+  "source": "Google AI",
+  "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+  "date": "2026-12-08T17:00:00+00:00"
+ },
+ {
+  "id": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+  "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+  "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+  "source": "Google AI",
+  "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+  "date": "2026-12-08T17:00:00+00:00"
+ },
+ {
+  "id": "https://www.technologyreview.com/?p=1151617",
+  "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+  "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+  "source": "MIT Technology Review IA",
+  "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help",
+  "date": "2026-12-08T17:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/ssh-post-quantum",
+  "title": "Post-quantum SSH on the Hub",
+  "link": "https://huggingface.co/blog/ssh-post-quantum",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-12-08T00:00:00+00:00"
+ },
+ {
+  "id": "https://www.technologyreview.com/?p=1151431",
+  "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+  "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+  "source": "MIT Technology Review IA",
+  "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear",
+  "date": "2026-12-07T18:28:21+00:00"
+ },
+ {
+  "id": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+  "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+  "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+  "source": "Google AI",
+  "summary": "Abstract intersecting boxes",
+  "date": "2026-12-07T18:00:00+00:00"
+ },
+ {
+  "id": "https://www.technologyreview.com/?p=1151253",
+  "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+  "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+  "source": "MIT Technology Review IA",
+  "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development ",
+  "date": "2026-12-07T11:21:08+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/harness-adapters-for-all",
+  "title": "Harness Adapters for All, Now!",
+  "link": "https://huggingface.co/blog/harness-adapters-for-all",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-12-07T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "title": "Ash: a leading Physical AI model built for the edge",
+  "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-12-04T15:30:06+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/qwen4",
+  "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+  "link": "https://huggingface.co/blog/qwen4",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-12-04T00:00:00+00:00"
+ },
+ {
+  "id": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+  "title": "Introducing mid-conversation instructions in the Gemini API",
+  "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+  "source": "Google AI",
+  "summary": "Mid-conversation instruction and tool changes preview",
+  "date": "2026-12-03T18:00:00+00:00"
+ },
+ {
+  "id": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+  "title": "The latest AI news we announced in November 2026",
+  "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+  "source": "Google AI",
+  "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+  "date": "2026-12-03T17:00:00+00:00"
+ },
+ {
+  "id": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+  "title": "3 Gemini holiday trends — and prompts to try",
+  "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+  "source": "Google AI",
+  "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
+  "date": "2026-12-03T14:00:00+00:00"
+ },
+ {
+  "id": "https://www.technologyreview.com/?p=1148873",
+  "title": "Rethinking governance for AI at scale",
+  "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+  "source": "MIT Technology Review IA",
+  "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users in",
+  "date": "2026-12-03T14:00:00+00:00"
+ },
+ {
+  "id": "https://www.technologyreview.com/?p=1148908",
+  "title": "Building for two complementary modes of AI work",
+  "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+  "source": "MIT Technology Review IA",
+  "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line betw",
+  "date": "2026-12-03T14:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+  "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+  "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-12-02T15:06:47+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/voice-code-bench",
+  "title": "Voice Code Bench joins the Open ASR Leaderboard",
+  "link": "https://huggingface.co/blog/voice-code-bench",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-12-02T00:00:00+00:00"
+ },
+ {
+  "id": "https://www.technologyreview.com/?p=1148615",
+  "title": "Building the next cognitive network",
+  "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+  "source": "MIT Technology Review IA",
+  "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambigu",
+  "date": "2026-12-01T15:00:00+00:00"
+ },
+ {
+  "id": "https://www.technologyreview.com/?p=1149847",
+  "title": "Securing the enterprise with AI detection and response",
+  "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+  "source": "MIT Technology Review IA",
+  "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which f",
+  "date": "2026-12-01T13:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+  "title": "State of Open Source on Hugging Face: Fall 2026",
+  "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-11-30T22:15:02+00:00"
+ },
+ {
+  "id": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+  "title": "How agents are reshaping software engineering",
+  "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+  "source": "Google AI",
+  "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+  "date": "2026-11-30T17:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+  "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+  "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-11-30T15:10:01+00:00"
+ },
+ {
+  "id": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+  "title": "We're rolling out a new model training control for Search Services History.",
+  "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+  "source": "Google AI",
+  "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+  "date": "2026-11-30T15:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+  "title": "Edge AI in wonderland",
+  "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-11-30T11:16:32+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/agent-evals-on-the-hub",
+  "title": "Evaluating agents entirely on the Hub",
+  "link": "https://huggingface.co/blog/agent-evals-on-the-hub",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-11-28T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/video-trainium3",
+  "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+  "link": "https://huggingface.co/blog/video-trainium3",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-11-27T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+  "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+  "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-11-26T11:37:17+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/training-swarms",
+  "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+  "link": "https://huggingface.co/blog/training-swarms",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-11-26T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+  "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+  "link": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-11-25T00:00:00+00:00"
+ },
+ {
+  "id": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+  "title": "How Gemini is changing the game for Golden State's organization and fans.",
+  "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+  "source": "Google AI",
+  "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
+  "date": "2026-11-24T16:00:00+00:00"
+ },
+ {
+  "id": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+  "title": "A more tailored Google Search that’s uniquely yours",
+  "link": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+  "source": "Google AI",
+  "summary": "Google Search bar with the text \"Personal Intelligence\" surrounded by the Google Wallet, Google Drive, GMail, Google Photos, Google Calendar, and Google G logo icons",
+  "date": "2026-11-23T17:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/agentic-evals",
+  "title": "How to build and maintain an agentic evaluation",
+  "link": "https://huggingface.co/blog/agentic-evals",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-11-23T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/inkling2mini",
+  "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+  "link": "https://huggingface.co/blog/inkling2mini",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-11-20T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/harness-adapters-at-scale",
+  "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+  "link": "https://huggingface.co/blog/harness-adapters-at-scale",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-11-20T00:00:00+00:00"
+ },
+ {
+  "id": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+  "title": "Introducing Tool Retrieval in the Gemini API",
+  "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+  "source": "Google AI",
+  "summary": "Gemini spark on a space background",
+  "date": "2026-11-19T18:00:00+00:00"
+ },
+ {
+  "id": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
+  "title": "Walter Isaacson on curiosity and creativity in the AI age.",
+  "link": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
+  "source": "Google AI",
+  "summary": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode.",
+  "date": "2026-11-19T17:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+  "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
+  "link": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-11-18T19:54:56+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
+  "title": "Why your fine-tuning job takes longer than the FLOPs say",
+  "link": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-11-18T18:53:43+00:00"
+ },
+ {
+  "id": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+  "title": "The Gemini app is now available on lower-memory Android devices.",
+  "link": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+  "source": "Google AI",
+  "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
+  "date": "2026-11-18T17:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/moe-expert-streaming",
+  "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+  "link": "https://huggingface.co/blog/moe-expert-streaming",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-11-18T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/rumble-2-flash",
+  "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
+  "link": "https://huggingface.co/blog/rumble-2-flash",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-11-18T00:00:00+00:00"
+ },
+ {
+  "id": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+  "title": "Put Gemini to work for you",
+  "link": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+  "source": "Google AI",
+  "summary": "A user interface displaying the prompt \"What can I get done for you?\" above an input box containing placeholder text \"Describe a task\".",
+  "date": "2026-11-17T17:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/openrouter",
+  "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
+  "link": "https://huggingface.co/blog/openrouter",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-11-16T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
+  "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
+  "link": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-11-12T19:07:35+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/3d-lora-finetuning",
+  "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
+  "link": "https://huggingface.co/blog/3d-lora-finetuning",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-11-12T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/qvac/botpsy",
+  "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
+  "link": "https://huggingface.co/blog/qvac/botpsy",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-11-11T05:01:16+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/token-pooling",
+  "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
+  "link": "https://huggingface.co/blog/token-pooling",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-11-11T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/hub-gcp-marketplace",
+  "title": "Pay for Hugging Face Hub with your Google Cloud Account",
+  "link": "https://huggingface.co/blog/hub-gcp-marketplace",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-11-10T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/decision",
+  "title": "Decision Models in Hugging Face",
+  "link": "https://huggingface.co/blog/decision",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-11-10T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
+  "title": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
+  "link": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-11-09T12:34:29+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/open-asr-leaderboard-liva",
+  "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
+  "link": "https://huggingface.co/blog/open-asr-leaderboard-liva",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-11-06T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/phonon-tts",
+  "title": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
+  "link": "https://huggingface.co/blog/phonon-tts",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-11-05T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
+  "title": "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out",
+  "link": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-11-04T17:50:10+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/ibm-research/palette-deck-building",
+  "title": "Palette: teaching a small model to build decks in your design language",
+  "link": "https://huggingface.co/blog/ibm-research/palette-deck-building",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-11-03T16:35:36+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/cwe-bench",
+  "title": "CWE-bench v2: More coverage, quality, and transparency",
+  "link": "https://huggingface.co/blog/cwe-bench",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-11-03T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/transformers-mic",
+  "title": "Transformers Model Integration Contracts",
+  "link": "https://huggingface.co/blog/transformers-mic",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-11-03T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
+  "title": "Granite Switch 4.1.1 — Update models like you update software",
+  "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-10-29T13:37:07+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/announcing-project-protostar",
+  "title": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
+  "link": "https://huggingface.co/blog/announcing-project-protostar",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-10-29T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/mistral-large4",
+  "title": "Welcome Le Chonk: Mistral Large 4 on Hugging Face",
+  "link": "https://huggingface.co/blog/mistral-large4",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-10-29T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/anydecisionmodel",
+  "title": "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms",
+  "link": "https://huggingface.co/blog/anydecisionmodel",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-10-29T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/LiquidAI/lfm3",
+  "title": "Build specialized multimodal models with LFM3",
+  "link": "https://huggingface.co/blog/LiquidAI/lfm3",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-10-27T17:16:52+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/torch-neuronx-model-support",
+  "title": "Does Your Model Run on AWS Trainium? Look It Up",
+  "link": "https://huggingface.co/blog/torch-neuronx-model-support",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-10-23T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/microsoft/thinkingbox-training",
+  "title": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox",
+  "link": "https://huggingface.co/blog/microsoft/thinkingbox-training",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-10-22T22:24:34+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization",
+  "title": "How Specializing the Vocabulary of SLMs Can Cut Inference Cost by 77% in Real Applications",
+  "link": "https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-10-21T17:35:36+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/amazon/profiling-torchneuron-part-1",
+  "title": "Profiling TorchNeuron (Part 1): System-level profiling on AWS Trainium.",
+  "link": "https://huggingface.co/blog/amazon/profiling-torchneuron-part-1",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-10-21T16:04:43+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/hf-torchtpu",
+  "title": "Hugging Face ❤️ TorchTPU: TPUs, Natively",
+  "link": "https://huggingface.co/blog/hf-torchtpu",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-10-20T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/anylanguagemodel-1-0",
+  "title": "AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms",
+  "link": "https://huggingface.co/blog/anylanguagemodel-1-0",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-10-20T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/mps-pytorch-2-15",
+  "title": "MPS in PyTorch 2.15",
+  "link": "https://huggingface.co/blog/mps-pytorch-2-15",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-10-20T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/hf-torchneuron",
+  "title": "TorchNeuron: running HF models on AWS Trainium is easier than ever",
+  "link": "https://huggingface.co/blog/hf-torchneuron",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-10-19T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/reflection-beam",
+  "title": "Welcome Beam: a 501B open model you can own, customize, and scale",
+  "link": "https://huggingface.co/blog/reflection-beam",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-10-16T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/swiss-ai/apertus-v15-release-notes",
+  "title": "Apertus 1.5 Release Notes",
+  "link": "https://huggingface.co/blog/swiss-ai/apertus-v15-release-notes",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-10-15T09:08:45+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/meta-muse-spark-open",
+  "title": "Welcome Muse Spark Open: open-weight frontier multimodal mixture-of-experts model from Meta",
+  "link": "https://huggingface.co/blog/meta-muse-spark-open",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-10-15T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/flux-3",
+  "title": "Welcome FLUX.3 Image Klein in Diffusers",
+  "link": "https://huggingface.co/blog/flux-3",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-10-15T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
+  "title": "Run fast, private agents on-device with LFM2.5-24B-A2B",
+  "link": "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-10-13T17:05:48+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/building-with-ml-intern",
+  "title": "The model that didn't exist, so you made it yourself",
+  "link": "https://huggingface.co/blog/building-with-ml-intern",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-10-08T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/tiiuae/falcon-asr",
+  "title": "Introducing Falcon ASR",
+  "link": "https://huggingface.co/blog/tiiuae/falcon-asr",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-10-07T13:21:03+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/microsoft/thinkingbox",
+  "title": "The Agent Said It Was Done. The Database Disagreed.",
+  "link": "https://huggingface.co/blog/microsoft/thinkingbox",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-10-03T22:56:48+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
+  "title": "AutoSynthData: Generating Training Data for Enterprise Agents",
+  "link": "https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-10-02T04:01:31+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/open-tts-leaderboard",
+  "title": "Open TTS Leaderboard: Scalable Evaluation for Multilingual Text-to-Speech and Voice Cloning",
+  "link": "https://huggingface.co/blog/open-tts-leaderboard",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-09-30T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source",
+  "title": "Getting the Source Right, Not Just the Fact: Source-Aware Verification for MCP Agents",
+  "link": "https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-09-29T13:07:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/Hcompany/holo4",
+  "title": "Holo4: powering generalist computer-use agents",
+  "link": "https://huggingface.co/blog/Hcompany/holo4",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-09-28T09:44:05+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/rl-environments",
+  "title": "Welcome RL Environments to the hub",
+  "link": "https://huggingface.co/blog/rl-environments",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-09-28T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/evaleval-aisi",
+  "title": "How UK AISI and EvalEval Are Making Benchmark Results Reproducible",
+  "link": "https://huggingface.co/blog/evaleval-aisi",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-09-22T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/transformers-llama-cpp-quants",
+  "title": "Transformers now runs llama.cpp quants",
+  "link": "https://huggingface.co/blog/transformers-llama-cpp-quants",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-09-22T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/omlx",
+  "title": "Jun Kim, oMLX creator and maintainer, joins Hugging Face to support the MLX community",
+  "link": "https://huggingface.co/blog/omlx",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-09-22T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/tokenizers-v1",
+  "title": "tokenizers v1: encode, decode and scaling, measured",
+  "link": "https://huggingface.co/blog/tokenizers-v1",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-09-21T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/ibm-research/altk-evolve-consistency",
+  "title": "Your Agent Aced the Task. Will It Do It Again?",
+  "link": "https://huggingface.co/blog/ibm-research/altk-evolve-consistency",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-09-15T16:00:44+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/asyncgrpo-lora-hfjobs",
+  "title": "Async GRPO with LoRA across HF Jobs: a bucket, a proxy, and no NCCL",
+  "link": "https://huggingface.co/blog/asyncgrpo-lora-hfjobs",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-09-10T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/gradio-workflow-1111",
+  "title": "Rebuilding AUTOMATIC1111 with Gradio Workflow",
+  "link": "https://huggingface.co/blog/gradio-workflow-1111",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-09-10T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/Hcompany/neomme",
+  "title": "NeoMME: an efficient Multimodal-native and Multilingual Encoder",
+  "link": "https://huggingface.co/blog/Hcompany/neomme",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-09-03T13:13:48+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/grpo-with-trl-ifstruct",
+  "title": "Fine-tuning a 350M Model for Better Structured Outputs in 100 GRPO Steps",
+  "link": "https://huggingface.co/blog/grpo-with-trl-ifstruct",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-09-03T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/funes",
+  "title": "Give Your Coding Agents a Memory You Own",
+  "link": "https://huggingface.co/blog/funes",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-09-03T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/train-to-paint-with-code",
+  "title": "Training a coding model to paint watercolours with TRL and OpenEnv",
+  "link": "https://huggingface.co/blog/train-to-paint-with-code",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-09-03T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/allenai/benchmirt",
+  "title": "BenchMIRT: What are LLM benchmarks actually measuring?",
+  "link": "https://huggingface.co/blog/allenai/benchmirt",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-09-01T21:39:07+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/webgpu-kernels",
+  "title": "Introducing @huggingface/kernels: 200+ WebGPU Kernels for Local AI",
+  "link": "https://huggingface.co/blog/webgpu-kernels",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-09-01T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/open-asr-leaderboard-global-south",
+  "title": "The Open ASR Leaderboard Adds Its First Global South Language",
+  "link": "https://huggingface.co/blog/open-asr-leaderboard-global-south",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-08-28T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/train-multi-vector-encoder",
+  "title": "Training and Finetuning Multi-Vector Embedding Models with Sentence Transformers",
+  "link": "https://huggingface.co/blog/train-multi-vector-encoder",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-08-26T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/ibm-granite/granite-4-2",
+  "title": "Granite 4.2 LLMs: How They're Built",
+  "link": "https://huggingface.co/blog/ibm-granite/granite-4-2",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-08-25T15:14:14+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/MultiverseComputingCAI/quantization-aware-healing",
+  "title": "Quantization-Aware Healing: a compressed, 4-bit model that outperforms its full-precision original",
+  "link": "https://huggingface.co/blog/MultiverseComputingCAI/quantization-aware-healing",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-08-25T11:39:24+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/gradio-workflow-guide",
+  "title": "Wire It, Run It, Deploy It: AI Workflows in Gradio",
+  "link": "https://huggingface.co/blog/gradio-workflow-guide",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-08-25T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/pwc-search",
+  "title": "How Hugging Face Inference Endpoints, Jobs, and Buckets Power Search on Papers with Code",
+  "link": "https://huggingface.co/blog/pwc-search",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-08-21T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/asr-benchmark-optimization",
+  "title": "Measuring benchmark optimization in speech recognition",
+  "link": "https://huggingface.co/blog/asr-benchmark-optimization",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-08-21T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/LiquidAI/lfm25-dspark",
+  "title": "Up to 3.2x Faster Inference with LFM2.5-DSpark",
+  "link": "https://huggingface.co/blog/LiquidAI/lfm25-dspark",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-08-20T16:52:57+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/ibm-research/altk-evolve-hmm",
+  "title": "How Much Memory Does Your Agent Actually Need?",
+  "link": "https://huggingface.co/blog/ibm-research/altk-evolve-hmm",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-08-18T18:09:38+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/multi-vector-encoder",
+  "title": "Multi-Vector (Late Interaction) Embedding Models with Sentence Transformers",
+  "link": "https://huggingface.co/blog/multi-vector-encoder",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-08-18T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/Dharma-AI/gpu-management-pt2",
+  "title": "Same Cluster, 33 Points More Utilization: What Changed Was the Order",
+  "link": "https://huggingface.co/blog/Dharma-AI/gpu-management-pt2",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-08-17T19:46:21+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/state-of-open-models-summer-2026",
+  "title": "State of Open Models: Summer 2026 Observations",
+  "link": "https://huggingface.co/blog/state-of-open-models-summer-2026",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-08-14T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/amazon/strands-lerobot-streaming-data-loop",
+  "title": "Record, train, and deploy from one place with Strands Agents, LeRobot, and Hugging Face Storage Buckets",
+  "link": "https://huggingface.co/blog/amazon/strands-lerobot-streaming-data-loop",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-08-13T17:16:04+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/icml-2026-open-reproductions",
+  "title": "What We Learned by Reproducing 2,200 papers from ICML",
+  "link": "https://huggingface.co/blog/icml-2026-open-reproductions",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-08-13T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/allenai/olmoearth-embeddings",
+  "title": "Introducing OlmoEarth embeddings: Custom embedding exports from OlmoEarth Studio for downstream analysis",
+  "link": "https://huggingface.co/blog/allenai/olmoearth-embeddings",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-08-12T16:14:36+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/ibm-research/altk-evolve-sldd",
+  "title": "Thinking of ACE? We Can Do It with Fewer Tokens",
+  "link": "https://huggingface.co/blog/ibm-research/altk-evolve-sldd",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-08-11T13:37:10+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/nvidia/magpie-tts-multilingual-voice-agents",
+  "title": "Build Low-Latency Multilingual Voice Agents: Open Weights & Full Deployment Control with NVIDIA Magpie TTS",
+  "link": "https://huggingface.co/blog/nvidia/magpie-tts-multilingual-voice-agents",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-08-10T16:25:36+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/MultiverseComputingCAI/efficient-knowledge-distillation",
+  "title": "Making Knowledge Distillation Cheap Enough to Run at Scale",
+  "link": "https://huggingface.co/blog/MultiverseComputingCAI/efficient-knowledge-distillation",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-08-10T10:05:36+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/muse-glimmer",
+  "title": "Meta is back with Muse Glimmer: local, agentic, multimodal, and open source",
+  "link": "https://huggingface.co/blog/muse-glimmer",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-08-10T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/baseten",
+  "title": "Baseten on Hugging Face Inference Providers 🔥",
+  "link": "https://huggingface.co/blog/baseten",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-08-06T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/Dharma-AI/gpu-management",
+  "title": "GPU Management: Why Idle GPUs Are the New Grounded Aircraft",
+  "link": "https://huggingface.co/blog/Dharma-AI/gpu-management",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-07-30T15:09:09+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/nvidia/cosmos-h-dreams",
+  "title": "NVIDIA Cosmos-H-Dreams: Bringing Real-Time Generative Simulation to Surgical Robotics",
+  "link": "https://huggingface.co/blog/nvidia/cosmos-h-dreams",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-07-27T09:32:20+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/agent-intrusion-technical-timeline",
+  "title": "Anatomy of a Frontier Lab Agent Intrusion: A Technical Timeline of the July 2026 Incident",
+  "link": "https://huggingface.co/blog/agent-intrusion-technical-timeline",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-07-27T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/nunchaku-diffusers",
+  "title": "Bringing Nunchaku 4-bit Diffusion Inference to Diffusers",
+  "link": "https://huggingface.co/blog/nunchaku-diffusers",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-07-23T00:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/grabette",
+  "title": "Grabette: an open system to record robot-manipulation data",
+  "link": "https://huggingface.co/blog/grabette",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-07-21T00:00:00+00:00"
+ }
+]
