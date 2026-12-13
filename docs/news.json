@@ -1,483 +1,543 @@
 [
  {
   "id": "https://www.theverge.com/?p=1055420",
-  "title": "Researchers derailed AI cyberattacks with video games",
+  "title": "Los investigadores descarrilaron los ciberataques de IA con videojuegos",
   "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
   "source": "The Verge IA",
-  "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers lef",
-  "date": "2026-12-12T19:13:02+00:00"
+  "summary": "La empresa de seguridad Tracebit demostró que, en algunos casos, los videojuegos podrían distraer a los agentes de IA encargados de ejecutar ciberataques. En un entorno experimental, los investigadores pidieron a varios agentes que realizaran una evaluación de seguridad de un entorno de AWS vulnerable. Pero los investigadores dejaron",
+  "date": "2026-12-12T19:13:02+00:00",
+  "es": true
  },
  {
   "id": "https://www.theverge.com/?p=1055225",
-  "title": "OpenAI’s new water and power numbers are missing the big picture",
+  "title": "Las nuevas cifras de agua y energía de OpenAI no captan el panorama general",
   "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
   "source": "The Verge IA",
-  "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours o",
-  "date": "2026-12-12T17:24:57+00:00"
+  "summary": "OpenAI está midiendo su impacto ambiental en semillas de sésamo y segundos de televisión vistos, no en el peaje que los centros de datos realmente cobran en las comunidades. En un nuevo informe técnico y una publicación de blog publicados esta semana, OpenAI reveló que una sola consulta ChatGPT utiliza una media de 0,33 vatios-hora o",
+  "date": "2026-12-12T17:24:57+00:00",
+  "es": true
  },
  {
   "id": "https://www.theverge.com/?p=1055263",
-  "title": "AI fan films have none of their low-budget predecessors’ human charm",
+  "title": "Las películas de fans de IA no tienen nada del encanto humano de sus predecesoras de bajo presupuesto",
   "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
   "source": "The Verge IA",
-  "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the late",
-  "date": "2026-12-12T12:00:00+00:00"
+  "summary": "La mayoría de las \"películas\" de inteligencia artificial más importantes de este año, como Odysseus: The Fall, han sido simplemente pálidas imitaciones de éxitos de taquilla de estudio. Han sido descuidados, pero se podía ver cómo sus creadores intentaban imitar la apariencia de funciones de prestigio producidas profesionalmente. Pero uno de los últimos",
+  "date": "2026-12-12T12:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://www.theverge.com/?p=1055315",
-  "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+  "title": "El detector SynthID de Google está buscando metadatos C2PA ahora",
   "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
   "source": "The Verge IA",
-  "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, ",
-  "date": "2026-12-11T23:13:05+00:00"
+  "summary": "Ahora, SynthID Detector de Google también puede detectar credenciales de contenido C2PA, para marcar más instancias de medios generados o editados por IA y brindar información sobre cómo se creó. SynthID es un método de marca de agua desarrollado por Google que puede indicar si una carga se realizó o editó con IA,",
+  "date": "2026-12-11T23:13:05+00:00",
+  "es": true
  },
  {
   "id": "https://www.theverge.com/?p=1054987",
-  "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+  "title": "OpenAI dice que GPT-6.3 Astra ahora entiende video y audio de forma nativa",
   "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
   "source": "The Verge IA",
-  "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can p",
-  "date": "2026-12-11T19:00:00+00:00"
+  "summary": "OpenAI está lanzando GPT-6.3 Astra, su nuevo modelo insignia de IA más eficiente que, según la compañía, puede percibir audio y video de forma nativa por primera vez. Ahora, en lugar de utilizar herramientas que primero dividían el movimiento y el sonido en imágenes fijas y transcripciones de texto, GPT-6.3 Astra puede p",
+  "date": "2026-12-11T19:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://www.technologyreview.com/?p=1152208",
-  "title": "Why dim software factories are the way forward",
+  "title": "Por qué las fábricas de software oscuras son el camino a seguir",
   "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
   "source": "MIT Technology Review IA",
-  "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxur",
-  "date": "2026-12-11T18:23:07+00:00"
+  "summary": "En la década de 1980, la mayoría de los automóviles no se fabricaban tan bien como hoy. A menudo, las piezas no encajaban del todo y salían de la línea de montaje todavía necesitando trabajo. Los fabricantes estaban buscando volumen, con una mentalidad de arreglar al final. Luego, en 1992, Lexus (el modelo de lujo de Toyota)",
+  "date": "2026-12-11T18:23:07+00:00",
+  "es": true
  },
  {
   "id": "https://www.theverge.com/?p=1054342",
-  "title": "The minimalist phones are starting to figure it out",
+  "title": "Los móviles minimalistas empiezan a darse cuenta",
   "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
   "source": "The Verge IA",
-  "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phon",
-  "date": "2026-12-11T15:00:00+00:00"
+  "summary": "Durante más de una década, el equipo que creó el Light Phone ha estado escuchando los mismos comentarios una y otra vez. Me encanta tu teléfono, siempre dice la gente, y una vez que tenga otra cosa, me apunto. Con el tiempo, Light ha agregado algunas de esas cosas a sus teléfonos; el teléfono ligero",
+  "date": "2026-12-11T15:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://www.theverge.com/?p=1053803",
-  "title": "Meta’s Muse Charm is a little too cute",
+  "title": "El Muse Charm de Meta es demasiado lindo",
   "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
   "source": "The Verge IA",
-  "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]",
-  "date": "2026-12-11T13:00:00+00:00"
+  "summary": "El Muse Charm hace honor a su nombre: es encantador. Pero después de usarlo durante una semana, no puedo decirte para quién es. Quiero decir, sé para quién es. Es para Mark Zuckerberg, que quiere tener en sus manos una pieza de hardware que no sea […]",
+  "date": "2026-12-11T13:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://www.theverge.com/?p=1054194",
-  "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+  "title": "Elizabeth Warren está afilando sus cuchillos para la industria de la IA",
   "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
   "source": "The Verge IA",
-  "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI",
-  "date": "2026-12-11T13:00:00+00:00"
+  "summary": "La senadora Elizabeth Warren (D-MA) está dispuesta a utilizar su poder como presidenta entrante del Comité Bancario del Senado para frenar la IA, incluso si eso significa amenazar a los ejecutivos con prisión. \"Las empresas y los ejecutivos no deberían poder escapar a la responsabilidad civil y penal por los daños a su IA.",
+  "date": "2026-12-11T13:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://www.theverge.com/?p=1054318",
-  "title": "After outcry, Chamberlain decides it doesn’t own your data",
+  "title": "Después de las protestas, Chamberlain decide que no es propietario de sus datos",
   "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
   "source": "The Verge IA",
-  "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it",
-  "date": "2026-12-11T09:07:13+00:00"
+  "summary": "El viernes, le contamos cómo el gigante de los abridores de puertas de garaje, Chamberlain, aparentemente se había otorgado una licencia permanente para hacer lo que quisiera con sus datos, incluido el entrenamiento de IA, en los nuevos Términos de servicio de MyQ que entrarán en vigor el 6 de enero para los abridores y cámaras Chamberlain y Liftmaster. pero",
+  "date": "2026-12-11T09:07:13+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/training-swarms-part-2",
-  "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+  "title": "Enjambres, solos, foros de mensajes y artefactos: ¿cuándo ayuda dejar hablar a un enjambre?",
   "link": "https://huggingface.co/blog/training-swarms-part-2",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-12-11T00:00:00+00:00"
+  "date": "2026-12-11T00:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/hf-s3ream",
-  "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+  "title": "Copia de transmisión a escala de petabytes desde Amazon S3 a Hugging Face Buckets",
   "link": "https://huggingface.co/blog/hf-s3ream",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-12-11T00:00:00+00:00"
+  "date": "2026-12-11T00:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://www.theverge.com/?p=1054113",
-  "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+  "title": "La primera gran actualización de HomeView te permite chatear con asistentes de IA como ChatGPT y Claude",
   "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
   "source": "The Verge IA",
-  "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the updat",
-  "date": "2026-12-10T21:59:56+00:00"
+  "summary": "Apple ahora permite a los usuarios de HomeView hablar con chatbots de IA de terceros como ChatGPT, Gemini y Claude gracias a la versión 27.3 del software HomeView, que se lanzó hoy como la primera actualización importante de software para la pantalla inteligente lanzada recientemente, según informó 9to5Mac. Como parte de la actualización",
+  "date": "2026-12-10T21:59:56+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-  "title": "The Open Data Behind Nemotron Models",
+  "title": "Los datos abiertos detrás de los modelos Nemotron",
   "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-12-10T19:15:09+00:00"
+  "date": "2026-12-10T19:15:09+00:00",
+  "es": true
  },
  {
   "id": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-  "title": "New updates to SynthID Detector",
+  "title": "Nuevas actualizaciones de SynthID Detector",
   "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
   "source": "Google AI",
-  "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-  "date": "2026-12-10T17:00:00+00:00"
+  "summary": "Google actualiza SynthID Detector para verificar las credenciales de contenido C2PA y lanza la API Verify AI. Vea las novedades.",
+  "date": "2026-12-10T17:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-  "title": "Playground is expanding to more countries and languages around the world.",
+  "title": "Playground se está expandiendo a más países e idiomas en todo el mundo.",
   "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
   "source": "Google AI",
-  "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-  "date": "2026-12-10T17:00:00+00:00"
+  "summary": "Google Playground se expande a más de 30 países nuevos y más de 40 idiomas. Crea y comparte juegos de navegador sin escribir código. Vea las novedades.",
+  "date": "2026-12-10T17:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-  "title": "Search Live adds new visual responses for your voice conversations.",
+  "title": "Search Live agrega nuevas respuestas visuales para sus conversaciones de voz.",
   "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
   "source": "Google AI",
-  "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-  "date": "2026-12-10T17:00:00+00:00"
+  "summary": "Google Search Live ahora ofrece respuestas visuales para respaldar conversaciones de voz. Obtenga los detalles.",
+  "date": "2026-12-10T17:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-  "title": "Our work with the Farm Bureau to support U.S. farmers",
+  "title": "Nuestro trabajo con Farm Bureau para apoyar a los agricultores estadounidenses",
   "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
   "source": "Google AI",
-  "summary": "A barn in a grass field",
-  "date": "2026-12-10T16:00:00+00:00"
+  "summary": "Un granero en un campo de hierba",
+  "date": "2026-12-10T16:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-  "title": "Training the next Olmo with Google Cloud TPUs",
+  "title": "Entrenando al próximo Olmo con las TPU de Google Cloud",
   "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-12-10T15:05:52+00:00"
+  "date": "2026-12-10T15:05:52+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/qvac/transcribepsy2",
-  "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+  "title": "QVAC TranscribePsy2: reconocimiento de voz multilingüe más preciso, desde el teléfono hasta la GPU",
   "link": "https://huggingface.co/blog/qvac/transcribepsy2",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-12-10T09:18:08+00:00"
+  "date": "2026-12-10T09:18:08+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/phonon-15-languages",
-  "title": "Phonon TTS now speaks 15 languages",
+  "title": "Phonon TTS ahora habla 15 idiomas",
   "link": "https://huggingface.co/blog/phonon-15-languages",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-12-10T00:00:00+00:00"
+  "date": "2026-12-10T00:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/color-speech",
-  "title": "Accelerating Color’s beta development with open models",
+  "title": "Acelerando el desarrollo beta de Color con modelos abiertos",
   "link": "https://huggingface.co/blog/color-speech",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-12-10T00:00:00+00:00"
+  "date": "2026-12-10T00:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/evaleval-eu-ai-office",
-  "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+  "title": "Informes abiertos y estandarizados para las evaluaciones de manipulación nociva de la Oficina de IA de la UE",
   "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-12-10T00:00:00+00:00"
+  "date": "2026-12-10T00:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-  "title": "Try your Google AI Ultra plan in eligible coding agents",
+  "title": "Pruebe su plan Google AI Ultra en agentes de codificación elegibles",
   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
   "source": "Google AI",
-  "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-  "date": "2026-12-09T22:30:00+00:00"
+  "summary": "Banner editorial mínimo que muestra la chispa de Gemini junto con Google AI Ultra, la línea Use Gemini 4 directamente en los agentes de codificación participantes y chips para Amp Code, fx de Vercel, Hermes Agent, omp, OpenClaw, OpenCode y Pi.",
+  "date": "2026-12-09T22:30:00+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-  "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+  "title": "Lo que puede crear en 24 horas con modelos de lenguaje pequeño en una Lenovo ThinkStation PGX (NVIDIA GB10)",
   "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-12-09T19:14:53+00:00"
+  "date": "2026-12-09T19:14:53+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-  "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+  "title": "Agentes que despiertan: cómo CUGA escucha, actúa e informa",
   "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-12-09T17:04:49+00:00"
+  "date": "2026-12-09T17:04:49+00:00",
+  "es": true
  },
  {
   "id": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-  "title": "We’re co-designing an AI research assistant for policymakers.",
+  "title": "Estamos codiseñando un asistente de investigación de IA para formuladores de políticas.",
   "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
   "source": "Google AI",
-  "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-  "date": "2026-12-09T17:00:00+00:00"
+  "summary": "Google está codiseñando Policy Compass, un asistente de inteligencia artificial para ayudar a los formuladores de políticas a probar proyectos de políticas en Sudáfrica. Obtenga los detalles.",
+  "date": "2026-12-09T17:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://www.technologyreview.com/?p=1151901",
-  "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+  "title": "Un informe histórico pronostica el fin de la IA para 2030. Verificamos si va por buen camino",
   "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
   "source": "MIT Technology Review IA",
-  "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former ",
-  "date": "2026-12-09T14:54:05+00:00"
+  "summary": "En abril de 2025, un grupo de investigación sin fines de lucro llamado AI Futures Project publicó un influyente informe llamado “AI 2027”, que intentaba predecir, con extremo detalle, exactamente cómo podría desarrollarse la IA en los siguientes meses y años. Su autor principal, Daniel Kokotajlo, fue un ex",
+  "date": "2026-12-09T14:54:05+00:00",
+  "es": true
  },
  {
   "id": "https://www.technologyreview.com/?p=1148896",
-  "title": "Fraud prevention as a catalyst for growth",
+  "title": "La prevención del fraude como catalizador del crecimiento",
   "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
   "source": "MIT Technology Review IA",
-  "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process o",
-  "date": "2026-12-09T14:22:13+00:00"
+  "summary": "En la plataforma financiera Fundwell, la organización quería ir más allá de los préstamos para crear un conjunto completo de herramientas digitales y financieras que pudieran ayudar a las empresas a administrar el dinero de manera más eficiente. Sin embargo, estaba luchando por escalar. Los nuevos solicitantes tuvieron que pasar por un proceso engorroso o",
+  "date": "2026-12-09T14:22:13+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/recall-eval",
-  "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+  "title": "¿Puede la memoria de su agente encontrar la respuesta? Presentamos la evaluación de recuperación",
   "link": "https://huggingface.co/blog/recall-eval",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-12-09T00:00:00+00:00"
+  "date": "2026-12-09T00:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-  "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+  "title": "Crea y edita imágenes en Buscar con Nano Banana 3, nuestro mejor modelo de imágenes hasta el momento.",
   "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
   "source": "Google AI",
-  "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-  "date": "2026-12-08T17:00:00+00:00"
+  "summary": "Cree y edite imágenes en la Búsqueda de Google con Nano Banana 3. Disfrute de una edición precisa paso a paso y fondos transparentes. Vea las novedades.",
+  "date": "2026-12-08T17:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-  "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+  "title": "Vea lo que funcionó en 2026 antes de planificar 2027 con Ask Advisor en Google Analytics.",
   "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
   "source": "Google AI",
-  "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-  "date": "2026-12-08T17:00:00+00:00"
+  "summary": "Revise sus resultados de 2026 con Ask Advisor en Google Analytics. Utilice conocimientos conversacionales de Gemini para diagnosticar el rendimiento. Obtenga los detalles.",
+  "date": "2026-12-08T17:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://www.technologyreview.com/?p=1151617",
-  "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+  "title": "El creador de Pokémon Go ha creado un modelo de IA que refleja el mundo real",
   "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
   "source": "MIT Technology Review IA",
-  "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help",
-  "date": "2026-12-08T17:00:00+00:00"
+  "summary": "Niantic Spatial ha presentado Vega, un modelo de inteligencia artificial que puede convertir fotografías y datos de sensores en un mapa 3D preciso del mundo real mucho más rápido de lo que era posible anteriormente. La compañía, una filial de Niantic, que creó el popular juego móvil Pokémon Go, dice que el modelo ayudará",
+  "date": "2026-12-08T17:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/ssh-post-quantum",
-  "title": "Post-quantum SSH on the Hub",
+  "title": "SSH poscuántico en el Hub",
   "link": "https://huggingface.co/blog/ssh-post-quantum",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-12-08T00:00:00+00:00"
+  "date": "2026-12-08T00:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://www.technologyreview.com/?p=1151431",
-  "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+  "title": "El susto de la criptografía de la IA expuso un problema de comunicación que no va a desaparecer",
   "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
   "source": "MIT Technology Review IA",
-  "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear",
-  "date": "2026-12-07T18:28:21+00:00"
+  "summary": "Esta historia apareció originalmente en The Algorithm, nuestro boletín semanal sobre IA. Para recibir primero historias como esta en su bandeja de entrada, regístrese aquí. La criptografía, que oculta datos confidenciales como información bancaria y secretos de estado detrás de matemáticas extremadamente difíciles, es algo que rara vez se escucha.",
+  "date": "2026-12-07T18:28:21+00:00",
+  "es": true
  },
  {
   "id": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-  "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+  "title": "Únase al nuevo intensivo de evaluación de IA de Google y Kaggle",
   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
   "source": "Google AI",
-  "summary": "Abstract intersecting boxes",
-  "date": "2026-12-07T18:00:00+00:00"
+  "summary": "Cuadros abstractos que se cruzan",
+  "date": "2026-12-07T18:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://www.technologyreview.com/?p=1151253",
-  "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+  "title": "Científico jefe de OpenAI: “Debemos establecer un punto de parada”",
   "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
   "source": "MIT Technology Review IA",
-  "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development ",
-  "date": "2026-12-07T11:21:08+00:00"
+  "summary": "Cada vez que hablo con el científico jefe de OpenAI, Jakub Pachocki, parece más preocupado por el futuro que la vez anterior. “El escenario que más me preocupa es que entremos en una carrera armamentista en materia de IA”, me dijo el martes pasado. “Me preocupa que el desarrollo desenfrenado",
+  "date": "2026-12-07T11:21:08+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/harness-adapters-for-all",
-  "title": "Harness Adapters for All, Now!",
+  "title": "Adaptadores de arnés para todos, ¡ahora!",
   "link": "https://huggingface.co/blog/harness-adapters-for-all",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-12-07T00:00:00+00:00"
+  "date": "2026-12-07T00:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-  "title": "Ash: a leading Physical AI model built for the edge",
+  "title": "Ash: un modelo líder de IA física creado para el borde",
   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-12-04T15:30:06+00:00"
+  "date": "2026-12-04T15:30:06+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/qwen4",
-  "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+  "title": "Bienvenido Qwen 4: Inteligencia de vanguardia en el dispositivo",
   "link": "https://huggingface.co/blog/qwen4",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-12-04T00:00:00+00:00"
+  "date": "2026-12-04T00:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-  "title": "Introducing mid-conversation instructions in the Gemini API",
+  "title": "Presentación de instrucciones a mitad de conversación en la API de Gemini",
   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
   "source": "Google AI",
-  "summary": "Mid-conversation instruction and tool changes preview",
-  "date": "2026-12-03T18:00:00+00:00"
+  "summary": "Vista previa de cambios de herramientas y instrucciones en mitad de una conversación",
+  "date": "2026-12-03T18:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-  "title": "The latest AI news we announced in November 2026",
+  "title": "Las últimas novedades sobre IA que anunciamos en noviembre de 2026",
   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
   "source": "Google AI",
-  "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
-  "date": "2026-12-03T17:00:00+00:00"
+  "summary": "iframe que muestra un activo de héroe moviéndose a través de tarjetas de imágenes que representan diferentes actualizaciones de noticias de IA",
+  "date": "2026-12-03T17:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-  "title": "3 Gemini holiday trends — and prompts to try",
+  "title": "3 tendencias navideñas de Géminis y sugerencias para probar",
   "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
   "source": "Google AI",
-  "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
-  "date": "2026-12-03T14:00:00+00:00"
+  "summary": "Tres tarjetas superpuestas en ángulo, una al lado de la otra: regalos navideños envueltos debajo de un árbol a la izquierda, una persona tomando una foto de los ingredientes para cocinar con un teléfono inteligente en el centro y una vista de una ciudad desde la ventana de un avión con un mensaje de texto a la derecha.",
+  "date": "2026-12-03T14:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://www.technologyreview.com/?p=1148873",
-  "title": "Rethinking governance for AI at scale",
+  "title": "Repensar la gobernanza de la IA a escala",
   "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
   "source": "MIT Technology Review IA",
-  "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users in",
-  "date": "2026-12-03T14:00:00+00:00"
+  "summary": "La regla de oro del buen diseño es: las soluciones más sofisticadas son casi invisibles. Un sistema de transporte bien diseñado lleva a los pasajeros a donde necesitan ir sin tener que descifrar señales crípticas. Una máquina cuidadosamente diseñada muestra controles operativos donde los usuarios en",
+  "date": "2026-12-03T14:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://www.technologyreview.com/?p=1148908",
-  "title": "Building for two complementary modes of AI work",
+  "title": "Construyendo para dos modos complementarios de trabajo de IA",
   "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
   "source": "MIT Technology Review IA",
-  "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line betw",
-  "date": "2026-12-03T14:00:00+00:00"
+  "summary": "Para decidir cuánta autoridad conceder a un sistema de IA, primero pregunte si tener un ser humano en el circuito realmente mejoraría el resultado. Con Gartner prediciendo que la IA resolverá el 80% de los problemas comunes de servicio al cliente para 2029, más empresas están sopesando dónde trazar la línea entre",
+  "date": "2026-12-03T14:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-  "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+  "title": "EVA-Bench se vuelve multilingüe: lo que las puntuaciones en inglés no te dicen",
   "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-12-02T15:06:47+00:00"
+  "date": "2026-12-02T15:06:47+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/voice-code-bench",
-  "title": "Voice Code Bench joins the Open ASR Leaderboard",
+  "title": "Voice Code Bench se une a la clasificación Open ASR",
   "link": "https://huggingface.co/blog/voice-code-bench",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-12-02T00:00:00+00:00"
+  "date": "2026-12-02T00:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://www.technologyreview.com/?p=1148615",
-  "title": "Building the next cognitive network",
+  "title": "Construyendo la próxima red cognitiva",
   "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
   "source": "MIT Technology Review IA",
-  "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambigu",
-  "date": "2026-12-01T15:00:00+00:00"
+  "summary": "Durante décadas, la computación binaria clásica ha formado la base de la tecnología digital moderna. Este sistema determinista basado en reglas es muy preciso y predecible, perfecto para lógica matemática, hojas de cálculo y gestión de bases de datos. Pero las cargas de trabajo actuales son mucho más ambiguas",
+  "date": "2026-12-01T15:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://www.technologyreview.com/?p=1149847",
-  "title": "Securing the enterprise with AI detection and response",
+  "title": "Proteger la empresa con detección y respuesta de IA",
   "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
   "source": "MIT Technology Review IA",
-  "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which f",
-  "date": "2026-12-01T13:00:00+00:00"
+  "summary": "Un gerente de ventas le pide a un agente de IA que prepare una sesión informativa para el cliente. Busca archivos internos, el sistema de gestión de relaciones con el cliente (CRM) y cadenas de correo electrónico, luego invoca herramientas de productividad y resume los resultados. Los resultados parecen creíbles, pero nadie puede explicar qué f",
+  "date": "2026-12-01T13:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-  "title": "State of Open Source on Hugging Face: Fall 2026",
+  "title": "Estado del código abierto en Hugging Face: otoño de 2026",
   "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-11-30T22:15:02+00:00"
+  "date": "2026-11-30T22:15:02+00:00",
+  "es": true
  },
  {
   "id": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-  "title": "How agents are reshaping software engineering",
+  "title": "Cómo los agentes están remodelando la ingeniería de software",
   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
   "source": "Google AI",
-  "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
-  "date": "2026-11-30T17:00:00+00:00"
+  "summary": "Retrato del líder de Google Antigravity, Varun Mohan, sonriendo al aire libre, con gafas y un polo de punto verde oscuro.",
+  "date": "2026-11-30T17:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-  "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+  "title": "Granite Docling V2: modelos compactos de visión y lenguaje para la conversión de documentos de un extremo a otro",
   "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-11-30T15:10:01+00:00"
+  "date": "2026-11-30T15:10:01+00:00",
+  "es": true
  },
  {
   "id": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-  "title": "We're rolling out a new model training control for Search Services History.",
+  "title": "Estamos implementando un nuevo modelo de control de capacitación para el historial de servicios de búsqueda.",
   "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
   "source": "Google AI",
-  "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-  "date": "2026-11-30T15:00:00+00:00"
+  "summary": "Administre sus datos de Google con una nueva configuración que le permite optar por no participar en el entrenamiento de IA mientras conserva su historial de búsqueda, mapas y compras. Actualiza el tuyo.",
+  "date": "2026-11-30T15:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-  "title": "Edge AI in wonderland",
+  "title": "Edge AI en el país de las maravillas",
   "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-11-30T11:16:32+00:00"
+  "date": "2026-11-30T11:16:32+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/agent-evals-on-the-hub",
-  "title": "Evaluating agents entirely on the Hub",
+  "title": "Evaluación de agentes completamente en el Hub",
   "link": "https://huggingface.co/blog/agent-evals-on-the-hub",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-11-28T00:00:00+00:00"
+  "date": "2026-11-28T00:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/video-trainium3",
-  "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+  "title": "Llevando Trainium3 a la pista: generando vídeos con LTX-2.5",
   "link": "https://huggingface.co/blog/video-trainium3",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-11-27T00:00:00+00:00"
+  "date": "2026-11-27T00:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-  "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+  "title": "Presentamos el panel de referencia llama.cpp para AMD Ryzen y Radeon",
   "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-11-26T11:37:17+00:00"
+  "date": "2026-11-26T11:37:17+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/training-swarms",
-  "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+  "title": "Enjambres, bandadas, pandillas: cómo construir, entrenar y evaluar sistemas multiagente",
   "link": "https://huggingface.co/blog/training-swarms",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-11-26T00:00:00+00:00"
+  "date": "2026-11-26T00:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-  "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+  "title": "Inferencia de escalada Inkling 2 Mini en un RTX PRO 6000",
   "link": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-11-25T00:00:00+00:00"
+  "date": "2026-11-25T00:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-  "title": "How Gemini is changing the game for Golden State's organization and fans.",
+  "title": "Cómo Gemini está cambiando el juego para la organización y los fanáticos de Golden State.",
   "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
   "source": "Google AI",
-  "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-  "date": "2026-11-24T16:00:00+00:00"
+  "summary": "Google Gemini se asocia con Golden State para impulsar las experiencias de los fanáticos y las operaciones comerciales de Warriors, Valkyries y Chase Center. Ver las noticias.",
+  "date": "2026-11-24T16:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
