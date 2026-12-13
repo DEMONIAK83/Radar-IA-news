@@ -12,6 +12,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -28,6 +29,7 @@ FEEDS = [
 MAX_ITEMS = 150      # noticias guardadas en la página
 MAX_ALERTS = 10      # si hay más nuevas en una pasada, se envía un solo aviso resumen
 SEEN_LIMIT = 3000    # cuántos IDs recordar para no volver a avisar
+MAX_TRANSLATE = 60  # máximo de noticias traducidas por pasada (para no saturar el servicio)
 NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "").strip()
 PAGE_URL = os.environ.get("PAGE_URL", "").strip()  # URL pública de la página (GitHub Pages)
 
@@ -101,6 +103,25 @@ def parse_feed(data, source):
             "date": date.isoformat() if date else "",
         })
     return items
+
+
+def translate_es(text):
+    """Traduce al español usando el endpoint público de Google Translate (sin clave).
+    Si falla o el texto ya está en español, devuelve el original."""
+    if not text:
+        return text
+    try:
+        q = urllib.parse.quote(text[:1500])
+        url = ("https://translate.googleapis.com/translate_a/single"
+               f"?client=gtx&sl=auto&tl=es&dt=t&q={q}")
+        data = json.loads(fetch(url))
+        if len(data) > 2 and data[2] == "es":
+            return text
+        out = "".join(seg[0] for seg in data[0] if seg and seg[0])
+        return out or text
+    except Exception as e:  # si la traducción falla, se muestra el original
+        print(f"[aviso] traducción: {e}", file=sys.stderr)
+        return text
 
 
 def notify(title, body, click=None):
@@ -177,6 +198,11 @@ def main():
             fresh.append(it)
 
     fresh.sort(key=lambda x: x["date"], reverse=True)
+
+    for it in fresh[:MAX_TRANSLATE]:
+        it["title"] = translate_es(it["title"])
+        it["summary"] = translate_es(it["summary"])
+        time.sleep(0.3)
 
     if first_run:
         print(f"Primera ejecución: {len(fresh)} noticias guardadas sin avisar.")
