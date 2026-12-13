@@ -105,7 +105,7 @@ def parse_feed(data, source):
     return items
 
 
-def translate_es(text):
+def translate_es(text, strict=False):
     """Traduce al español usando el endpoint público de Google Translate (sin clave).
     Si falla o el texto ya está en español, devuelve el original."""
     if not text:
@@ -120,8 +120,22 @@ def translate_es(text):
         out = "".join(seg[0] for seg in data[0] if seg and seg[0])
         return out or text
     except Exception as e:  # si la traducción falla, se muestra el original
+        if strict:
+            raise
         print(f"[aviso] traducción: {e}", file=sys.stderr)
         return text
+
+
+def translate_item(it):
+    """Traduce título y resumen de una noticia. Devuelve False si el servicio falla."""
+    try:
+        it["title"] = translate_es(it["title"], strict=True)
+        it["summary"] = translate_es(it["summary"], strict=True)
+        it["es"] = True
+        return True
+    except Exception as e:
+        print(f"[aviso] traducción: {e}", file=sys.stderr)
+        return False
 
 
 def notify(title, body, click=None):
@@ -200,8 +214,8 @@ def main():
     fresh.sort(key=lambda x: x["date"], reverse=True)
 
     for it in fresh[:MAX_TRANSLATE]:
-        it["title"] = translate_es(it["title"])
-        it["summary"] = translate_es(it["summary"])
+        if not translate_item(it):
+            break
         time.sleep(0.3)
 
     if first_run:
@@ -214,6 +228,12 @@ def main():
             notify("Noticia IA", f"{it['source']}: {it['title']}", it["link"])
 
     stored = (fresh + stored)[:MAX_ITEMS]
+
+    # Noticias antiguas aún sin traducir: se traducen poco a poco en cada pasada
+    for it in [x for x in stored if not x.get("es")][:MAX_TRANSLATE]:
+        if not translate_item(it):
+            break
+        time.sleep(0.3)
     SEEN_FILE.write_text(json.dumps(seen[-SEEN_LIMIT:]))
     NEWS_FILE.write_text(json.dumps(stored, ensure_ascii=False, indent=1))
     (DOCS / "index.html").write_text(render(stored), encoding="utf-8")
