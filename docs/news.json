@@ -1,5 +1,86 @@
 [
  {
+  "id": "https://www.theverge.com/?p=1049455",
+  "title": "En 2026, el entretenimiento con IA todavía era demasiado descuidado para su propio bien",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+  "source": "The Verge IA",
+  "summary": "El año pasado, hubo mucha más discusión sobre cómo la IA generativa podría transformar Hollywood que películas o series reales creadas con esta tecnología. Pero en 2026, varios estudios y empresas de tecnología diferentes lanzaron proyectos que mostraban cuál es la capacidad actual de la IA.",
+  "date": "2026-12-15T12:00:00+00:00",
+  "es": true
+ },
+ {
+  "id": "https://www.theverge.com/?p=1056214",
+  "title": "Fujifilm emite una advertencia a medida que el firmware codificado por vibración se vuelve viral",
+  "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+  "source": "The Verge IA",
+  "summary": "El firmware de cámara personalizado ha ganado popularidad con la llegada de herramientas de codificación de IA accesibles, pero Fujifilm está disuadiendo a los fotógrafos de sumarse a esta tendencia. En un comunicado emitido el lunes, Fujifilm advierte que los usuarios que modifiquen especificaciones o instalen cualquier otra cosa",
+  "date": "2026-12-15T11:30:59+00:00",
+  "es": true
+ },
+ {
+  "id": "https://www.technologyreview.com/?p=1152972",
+  "title": "La IA enseñó a los robots a pensar. Ahora necesitan aprender a moverse.",
+  "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+  "source": "MIT Technology Review IA",
+  "summary": "Los robots actuales son excelentes planificando, pero no logran ejecutar estos planes de manera confiable o lo suficientemente rápida. Ninguna comprensión semántica, datos de Internet o videos de personas realizando tareas resolverán esto, y tampoco lo hará observar a una persona. Cada trabajo debe practicarse en el robot.",
+  "date": "2026-12-15T08:24:23+00:00",
+  "es": true
+ },
+ {
+  "id": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+  "title": "Inferencia programática: compilación de solicitudes en programas de autoverificación",
+  "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-12-14T21:49:44+00:00",
+  "es": true
+ },
+ {
+  "id": "https://www.theverge.com/?p=1055846",
+  "title": "OpenAI afirma que ChatGPT usará su computadora más rápido que usted con Skydive",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+  "source": "The Verge IA",
+  "summary": "OpenAI está implementando una gran actualización de la aplicación de escritorio macOS de ChatGPT, diciendo que ahora puede controlar su computadora para hacer las cosas \"en una fracción del tiempo que le tomaría a un humano\". La interfaz más rápida se llama Skydive y funciona utilizando el nuevo modelo GPT-6.1 Terra de OpenAI, un",
+  "date": "2026-12-14T19:00:00+00:00",
+  "es": true
+ },
+ {
+  "id": "https://www.theverge.com/?p=1055610",
+  "title": "La actualización iOS 27.3 de Apple amplía Siri AI",
+  "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+  "source": "The Verge IA",
+  "summary": "Apple acaba de lanzar iOS 27.3, presentando capacidades ampliadas para Siri AI junto con actualizaciones adicionales para las aplicaciones Safari, Salud y Apple TV en iPhones. Es otra gran actualización de software desde que Apple lanzó su tan esperada revisión de Siri AI con iOS 27 en septiembre, con",
+  "date": "2026-12-14T18:32:19+00:00",
+  "es": true
+ },
+ {
+  "id": "https://www.theverge.com/?p=1055729",
+  "title": "Apple está retrasando Siri Recap y Live Rewind",
+  "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+  "source": "The Verge IA",
+  "summary": "Apple está retrasando Siri Recap y Live Rewind, dos funciones que habrían permitido a los usuarios convertir el Apple Watch Series 12 y Ultra 4 en dispositivos que siempre escuchan. \"Estamos retrasando el lanzamiento público de Siri Recap y Live Rewind mientras continuamos perfeccionándolos y abordando los comentarios de",
+  "date": "2026-12-14T18:16:12+00:00",
+  "es": true
+ },
+ {
+  "id": "https://www.technologyreview.com/?p=1152838",
+  "title": "Podríamos ser más fáciles de clonar de lo que pensamos",
+  "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+  "source": "MIT Technology Review IA",
+  "summary": "Esta historia apareció originalmente en The Algorithm, nuestro boletín semanal sobre IA. Para recibir primero historias como esta en su bandeja de entrada, regístrese aquí. En octubre, tuve una llamada telefónica encantadora pero inquietante con Brian Michel, un nefrólogo semi-retirado (es decir, un médico que trabaja con riñones),",
+  "date": "2026-12-14T18:07:49+00:00",
+  "es": true
+ },
+ {
+  "id": "https://www.theverge.com/?p=1055800",
+  "title": "El director ejecutivo de Apple, John Ternus, dice que usa la IA \"muchas veces al día\", y no solo Siri",
+  "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+  "source": "The Verge IA",
+  "summary": "Si le preguntas a John Ternus, Apple no es \"pasiva\" con respecto a la IA; simplemente no quiere \"enviar tecnología por el simple hecho de hacerlo\". El lento despliegue de las funciones de inteligencia artificial de Apple fue uno de los mayores problemas que enfrentó el nuevo CEO de Apple cuando reemplazó a Tim Cook a principios de este año, ya que la competencia",
+  "date": "2026-12-14T17:37:01+00:00",
+  "es": true
+ },
+ {
   "id": "https://www.theverge.com/?p=1055733",
   "title": "Gemini AI está recibiendo un cambio de imagen agente similar al de Muse",
   "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
@@ -1117,210 +1198,155 @@
  },
  {
   "id": "https://huggingface.co/blog/grpo-with-trl-ifstruct",
-  "title": "Fine-tuning a 350M Model for Better Structured Outputs in 100 GRPO Steps",
+  "title": "Ajuste de un modelo 350M para obtener resultados mejor estructurados en 100 pasos de GRPO",
   "link": "https://huggingface.co/blog/grpo-with-trl-ifstruct",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-09-03T00:00:00+00:00"
+  "date": "2026-09-03T00:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/funes",
-  "title": "Give Your Coding Agents a Memory You Own",
+  "title": "Ofrezca a sus agentes codificadores una memoria de su propiedad",
   "link": "https://huggingface.co/blog/funes",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-09-03T00:00:00+00:00"
+  "date": "2026-09-03T00:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/train-to-paint-with-code",
-  "title": "Training a coding model to paint watercolours with TRL and OpenEnv",
+  "title": "Entrenando un modelo de codificación para pintar acuarelas con TRL y OpenEnv",
   "link": "https://huggingface.co/blog/train-to-paint-with-code",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-09-03T00:00:00+00:00"
+  "date": "2026-09-03T00:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/allenai/benchmirt",
-  "title": "BenchMIRT: What are LLM benchmarks actually measuring?",
+  "title": "BenchMIRT: ¿Qué miden realmente los puntos de referencia de LLM?",
   "link": "https://huggingface.co/blog/allenai/benchmirt",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-09-01T21:39:07+00:00"
+  "date": "2026-09-01T21:39:07+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/webgpu-kernels",
-  "title": "Introducing @huggingface/kernels: 200+ WebGPU Kernels for Local AI",
+  "title": "Presentamos @huggingface/kernels: más de 200 kernels WebGPU para IA local",
   "link": "https://huggingface.co/blog/webgpu-kernels",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-09-01T00:00:00+00:00"
+  "date": "2026-09-01T00:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/open-asr-leaderboard-global-south",
-  "title": "The Open ASR Leaderboard Adds Its First Global South Language",
+  "title": "La tabla de clasificación Open ASR agrega su primer idioma del Sur Global",
   "link": "https://huggingface.co/blog/open-asr-leaderboard-global-south",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-08-28T00:00:00+00:00"
+  "date": "2026-08-28T00:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/train-multi-vector-encoder",
-  "title": "Training and Finetuning Multi-Vector Embedding Models with Sentence Transformers",
+  "title": "Entrenamiento y ajuste de modelos de incrustación multivectorial con transformadores de oraciones",
   "link": "https://huggingface.co/blog/train-multi-vector-encoder",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-08-26T00:00:00+00:00"
+  "date": "2026-08-26T00:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/ibm-granite/granite-4-2",
-  "title": "Granite 4.2 LLMs: How They're Built",
+  "title": "Granite 4.2 LLM: cómo se construyen",
   "link": "https://huggingface.co/blog/ibm-granite/granite-4-2",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-08-25T15:14:14+00:00"
+  "date": "2026-08-25T15:14:14+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/MultiverseComputingCAI/quantization-aware-healing",
-  "title": "Quantization-Aware Healing: a compressed, 4-bit model that outperforms its full-precision original",
+  "title": "Quantization-Aware Healing: un modelo comprimido de 4 bits que supera a su original de total precisión",
   "link": "https://huggingface.co/blog/MultiverseComputingCAI/quantization-aware-healing",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-08-25T11:39:24+00:00"
+  "date": "2026-08-25T11:39:24+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/gradio-workflow-guide",
-  "title": "Wire It, Run It, Deploy It: AI Workflows in Gradio",
+  "title": "Conéctelo, ejecútelo, impleméntelo: flujos de trabajo de IA en Gradio",
   "link": "https://huggingface.co/blog/gradio-workflow-guide",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-08-25T00:00:00+00:00"
+  "date": "2026-08-25T00:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/pwc-search",
-  "title": "How Hugging Face Inference Endpoints, Jobs, and Buckets Power Search on Papers with Code",
+  "title": "Cómo los puntos finales, los trabajos y los depósitos de inferencia de caras abrazadas impulsan la búsqueda en documentos con código",
   "link": "https://huggingface.co/blog/pwc-search",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-08-21T00:00:00+00:00"
+  "date": "2026-08-21T00:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/asr-benchmark-optimization",
-  "title": "Measuring benchmark optimization in speech recognition",
+  "title": "Medición de la optimización de referencia en el reconocimiento de voz",
   "link": "https://huggingface.co/blog/asr-benchmark-optimization",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-08-21T00:00:00+00:00"
+  "date": "2026-08-21T00:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/LiquidAI/lfm25-dspark",
-  "title": "Up to 3.2x Faster Inference with LFM2.5-DSpark",
+  "title": "Inferencia hasta 3,2 veces más rápida con LFM2.5-DSpark",
   "link": "https://huggingface.co/blog/LiquidAI/lfm25-dspark",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-08-20T16:52:57+00:00"
+  "date": "2026-08-20T16:52:57+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/ibm-research/altk-evolve-hmm",
-  "title": "How Much Memory Does Your Agent Actually Need?",
+  "title": "¿Cuánta memoria necesita realmente su agente?",
   "link": "https://huggingface.co/blog/ibm-research/altk-evolve-hmm",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-08-18T18:09:38+00:00"
+  "date": "2026-08-18T18:09:38+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/multi-vector-encoder",
-  "title": "Multi-Vector (Late Interaction) Embedding Models with Sentence Transformers",
+  "title": "Modelos de integración multivectorial (interacción tardía) con transformadores de oraciones",
   "link": "https://huggingface.co/blog/multi-vector-encoder",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-08-18T00:00:00+00:00"
+  "date": "2026-08-18T00:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/Dharma-AI/gpu-management-pt2",
-  "title": "Same Cluster, 33 Points More Utilization: What Changed Was the Order",
+  "title": "Mismo cluster, 33 puntos más de utilización: lo que cambió fue el orden",
   "link": "https://huggingface.co/blog/Dharma-AI/gpu-management-pt2",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-08-17T19:46:21+00:00"
+  "date": "2026-08-17T19:46:21+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/state-of-open-models-summer-2026",
-  "title": "State of Open Models: Summer 2026 Observations",
+  "title": "Estado de los modelos abiertos: observaciones del verano de 2026",
   "link": "https://huggingface.co/blog/state-of-open-models-summer-2026",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-08-14T00:00:00+00:00"
- },
- {
-  "id": "https://huggingface.co/blog/amazon/strands-lerobot-streaming-data-loop",
-  "title": "Record, train, and deploy from one place with Strands Agents, LeRobot, and Hugging Face Storage Buckets",
-  "link": "https://huggingface.co/blog/amazon/strands-lerobot-streaming-data-loop",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-08-13T17:16:04+00:00"
- },
- {
-  "id": "https://huggingface.co/blog/icml-2026-open-reproductions",
-  "title": "What We Learned by Reproducing 2,200 papers from ICML",
-  "link": "https://huggingface.co/blog/icml-2026-open-reproductions",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-08-13T00:00:00+00:00"
- },
- {
-  "id": "https://huggingface.co/blog/allenai/olmoearth-embeddings",
-  "title": "Introducing OlmoEarth embeddings: Custom embedding exports from OlmoEarth Studio for downstream analysis",
-  "link": "https://huggingface.co/blog/allenai/olmoearth-embeddings",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-08-12T16:14:36+00:00"
- },
- {
-  "id": "https://huggingface.co/blog/ibm-research/altk-evolve-sldd",
-  "title": "Thinking of ACE? We Can Do It with Fewer Tokens",
-  "link": "https://huggingface.co/blog/ibm-research/altk-evolve-sldd",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-08-11T13:37:10+00:00"
- },
- {
-  "id": "https://huggingface.co/blog/nvidia/magpie-tts-multilingual-voice-agents",
-  "title": "Build Low-Latency Multilingual Voice Agents: Open Weights & Full Deployment Control with NVIDIA Magpie TTS",
-  "link": "https://huggingface.co/blog/nvidia/magpie-tts-multilingual-voice-agents",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-08-10T16:25:36+00:00"
- },
- {
-  "id": "https://huggingface.co/blog/MultiverseComputingCAI/efficient-knowledge-distillation",
-  "title": "Making Knowledge Distillation Cheap Enough to Run at Scale",
-  "link": "https://huggingface.co/blog/MultiverseComputingCAI/efficient-knowledge-distillation",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-08-10T10:05:36+00:00"
- },
- {
-  "id": "https://huggingface.co/blog/muse-glimmer",
-  "title": "Meta is back with Muse Glimmer: local, agentic, multimodal, and open source",
-  "link": "https://huggingface.co/blog/muse-glimmer",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-08-10T00:00:00+00:00"
- },
- {
-  "id": "https://huggingface.co/blog/baseten",
-  "title": "Baseten on Hugging Face Inference Providers 🔥",
-  "link": "https://huggingface.co/blog/baseten",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-08-06T00:00:00+00:00"
- },
- {
-  "id": "https://huggingface.co/blog/Dharma-AI/gpu-management",
-  "title": "GPU Management: Why Idle GPUs Are the New Grounded Aircraft",
-  "link": "https://huggingface.co/blog/Dharma-AI/gpu-management",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-07-30T15:09:09+00:00"
+  "date": "2026-08-14T00:00:00+00:00",
+  "es": true
  }
 ]
