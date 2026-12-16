@@ -1,5 +1,158 @@
 [
  {
+  "id": "https://www.theverge.com/?p=1057060",
+  "title": "El uso del ordenador de Gemini ahora es gratis en Mac",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+  "source": "The Verge IA",
+  "summary": "Google dice que puedes hacer que Gemini maneje tareas tediosas o repetitivas en tu escritorio ahora que el uso de la computadora está disponible de forma gratuita en la aplicación macOS Gemini. Funciona en una ventana en segundo plano, con una vista previa en vivo que puedes ver desde tu chat, para cosas como \"sacar especificaciones de un PDF a",
+  "date": "2026-12-15T21:45:14+00:00",
+  "es": true
+ },
+ {
+  "id": "https://www.theverge.com/?p=1056950",
+  "title": "El New York Times llega a un acuerdo de licencia de IA con Google",
+  "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+  "source": "The Verge IA",
+  "summary": "El New York Times ha llegado a un acuerdo de licencia de contenidos de IA con Google, anunció el editor el martes. Según el acuerdo de varios años, Google puede entrenar sus modelos de IA en los artículos del NYT, así como incluir resúmenes y extractos de ellos en todos sus productos de IA, según",
+  "date": "2026-12-15T21:09:49+00:00",
+  "es": true
+ },
+ {
+  "id": "https://www.theverge.com/?p=1056752",
+  "title": "La IA se está volviendo más inteligente y mejor ocultando lo que está haciendo",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+  "source": "The Verge IA",
+  "summary": "Los avances recientes en IA están haciendo que los agentes no sólo sean más inteligentes, sino también mejores a la hora de ocultar sus acciones. Esto es según un nuevo informe de la organización de investigación de seguridad de IA METR, que encontró que desde agosto de 2024 hasta julio de 2026, los agentes de IA mostraron mejoras en el lado oculto.",
+  "date": "2026-12-15T19:00:00+00:00",
+  "es": true
+ },
+ {
+  "id": "https://www.theverge.com/?p=1056824",
+  "title": "Muse AI ahora tiene una aplicación para Windows",
+  "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+  "source": "The Verge IA",
+  "summary": "Meta ahora está lanzando una aplicación de Windows para Muse, su animado agente de inteligencia artificial, y puedes descargar la aplicación desde Microsoft Store. Meta prometió inicialmente en octubre que la aplicación Muse para Windows estaba en camino, y el lanzamiento oficial se produce meses después de que Meta lanzara una aplicación Muse para Mac.",
+  "date": "2026-12-15T18:46:25+00:00",
+  "es": true
+ },
+ {
+  "id": "https://www.theverge.com/?p=1056741",
+  "title": "Lyria 4 de Google establece la estructura de una canción antes de generarla",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+  "source": "The Verge IA",
+  "summary": "Lyria 4, la última versión de la IA de creación musical de Google, comenzará con un esquema antes de generar canciones, incluyendo \"secciones desde la introducción y la preparación hasta el verso, el coro, el puente y la salida, junto con BPM, instrumentación, estilo y letra\". Las secciones tienen una marca de tiempo, por lo que",
+  "date": "2026-12-15T18:12:17+00:00",
+  "es": true
+ },
+ {
+  "id": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+  "title": "El modelo de predicción del lenguaje tabular de NVIDIA Kumo-Labs lleva el aprendizaje tabular en contexto a los LLM",
+  "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-12-15T18:00:53+00:00",
+  "es": true
+ },
+ {
+  "id": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+  "title": "Un agente creativo más útil en Google Flow",
+  "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+  "source": "Google AI",
+  "summary": "un vídeo que muestra la película de lanzamiento de flujo",
+  "date": "2026-12-15T18:00:00+00:00",
+  "es": true
+ },
+ {
+  "id": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+  "title": "Cómo Gemini 4 está ayudando a los científicos a acelerar su investigación",
+  "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+  "source": "Google AI",
+  "summary": "Arte digital abstracto en 3D que presenta una composición compleja de cintas de vidrio esmerilado translúcido, estructuras de celosía geométrica molecular azul, finas varillas doradas y esferas lisas dispuestas sobre un pedestal de piedra sobre un fondo azul degradado.",
+  "date": "2026-12-15T17:30:00+00:00",
+  "es": true
+ },
+ {
+  "id": "https://www.theverge.com/?p=1056516",
+  "title": "Wikimedia dice que sus costos de hardware se han \"triplicado\" y el tráfico de bots de IA no está ayudando",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+  "source": "The Verge IA",
+  "summary": "La Fundación Wikimedia, la organización sin fines de lucro que alberga Wikipedia, dijo en una publicación de blog que los aumentos de precios debido a la actual escasez de RAM y otros componentes han triplicado sus costos de hardware durante el año pasado. Sus compras de hardware ahora cuestan 13 millones de dólares al año, frente a 4 y 5 millones de dólares.",
+  "date": "2026-12-15T16:46:04+00:00",
+  "es": true
+ },
+ {
+  "id": "https://www.theverge.com/?p=1056001",
+  "title": "El ex ejecutivo de Microsoft Joe Belfiore está de regreso con una nueva aplicación de inteligencia artificial",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+  "source": "The Verge IA",
+  "summary": "Hay una nueva aplicación de chat de IA en escena, pero no intenta reemplazar completamente a ChatGPT, Claude, Copilot o Gemini. En cambio, Galileo, una aplicación experimental desarrollada por el ex ejecutivo de Microsoft Joe Belfiore y su hijo Alexander, tiene como objetivo conectar chats dispersos en plataformas, c",
+  "date": "2026-12-15T16:30:00+00:00",
+  "es": true
+ },
+ {
+  "id": "https://www.theverge.com/?p=1056406",
+  "title": "La nueva plataforma comercial del público se basa en la IA",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+  "source": "The Verge IA",
+  "summary": "La correduría digital Public está lanzando la lista de espera para una nueva plataforma comercial con capacidades de inteligencia artificial integradas. La plataforma, llamada Public Pro, permite a los operadores hablar con un asistente de inteligencia artificial para consultar acciones y mostrar indicadores de tendencias, así como crear herramientas comerciales personalizadas.",
+  "date": "2026-12-15T16:03:16+00:00",
+  "es": true
+ },
+ {
+  "id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+  "title": "Ash conduce un brazo robótico real desde un Jetson de 8 GB, con habilidades aprendidas en simulación",
+  "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-12-15T15:47:52+00:00",
+  "es": true
+ },
+ {
+  "id": "https://huggingface.co/blog/ibm-research/rad-tfm",
+  "title": "Creación de modelos de base tabulares robustos y adaptados al dominio",
+  "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-12-15T15:13:08+00:00",
+  "es": true
+ },
+ {
+  "id": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+  "title": "Cómo utilizan realmente los científicos la IA, según nuevos datos",
+  "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+  "source": "Google AI",
+  "summary": "Gráfico azul oscuro con una malla brillante de puntos conectados y el texto \"Google AI & Economy. AI in Science: Early insights\".",
+  "date": "2026-12-15T15:00:00+00:00",
+  "es": true
+ },
+ {
+  "id": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+  "title": "Tres cosas que aprendimos de 60 millones de interacciones con IA",
+  "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+  "source": "Google AI",
+  "summary": "Envíe un mensaje de texto con \"AI & Economy ATLAS v2.0 2026\" sobre una forma de globo con estructura alámbrica. Arriba a la derecha está la Google G.",
+  "date": "2026-12-15T14:00:00+00:00",
+  "es": true
+ },
+ {
+  "id": "https://huggingface.co/blog/diffusersjs",
+  "title": "Presentamos Difusores.js: generación local de imágenes, vídeos y música en tu navegador",
+  "link": "https://huggingface.co/blog/diffusersjs",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-12-15T00:00:00+00:00",
+  "es": true
+ },
+ {
+  "id": "https://huggingface.co/blog/phonon-small",
+  "title": "Phonon se hace más pequeño: abre tres modelos de texto a voz de 12 MB a 22 MB",
+  "link": "https://huggingface.co/blog/phonon-small",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-12-15T00:00:00+00:00",
+  "es": true
+ },
+ {
   "id": "https://www.theverge.com/?p=1049455",
   "title": "En 2026, el entretenimiento con IA todavía era demasiado descuidado para su propio bien",
   "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
@@ -1194,159 +1347,6 @@
   "source": "Hugging Face",
   "summary": "",
   "date": "2026-09-03T13:13:48+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/grpo-with-trl-ifstruct",
-  "title": "Ajuste de un modelo 350M para obtener resultados mejor estructurados en 100 pasos de GRPO",
-  "link": "https://huggingface.co/blog/grpo-with-trl-ifstruct",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-09-03T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/funes",
-  "title": "Ofrezca a sus agentes codificadores una memoria de su propiedad",
-  "link": "https://huggingface.co/blog/funes",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-09-03T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/train-to-paint-with-code",
-  "title": "Entrenando un modelo de codificación para pintar acuarelas con TRL y OpenEnv",
-  "link": "https://huggingface.co/blog/train-to-paint-with-code",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-09-03T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/allenai/benchmirt",
-  "title": "BenchMIRT: ¿Qué miden realmente los puntos de referencia de LLM?",
-  "link": "https://huggingface.co/blog/allenai/benchmirt",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-09-01T21:39:07+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/webgpu-kernels",
-  "title": "Presentamos @huggingface/kernels: más de 200 kernels WebGPU para IA local",
-  "link": "https://huggingface.co/blog/webgpu-kernels",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-09-01T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/open-asr-leaderboard-global-south",
-  "title": "La tabla de clasificación Open ASR agrega su primer idioma del Sur Global",
-  "link": "https://huggingface.co/blog/open-asr-leaderboard-global-south",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-08-28T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/train-multi-vector-encoder",
-  "title": "Entrenamiento y ajuste de modelos de incrustación multivectorial con transformadores de oraciones",
-  "link": "https://huggingface.co/blog/train-multi-vector-encoder",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-08-26T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/ibm-granite/granite-4-2",
-  "title": "Granite 4.2 LLM: cómo se construyen",
-  "link": "https://huggingface.co/blog/ibm-granite/granite-4-2",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-08-25T15:14:14+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/MultiverseComputingCAI/quantization-aware-healing",
-  "title": "Quantization-Aware Healing: un modelo comprimido de 4 bits que supera a su original de total precisión",
-  "link": "https://huggingface.co/blog/MultiverseComputingCAI/quantization-aware-healing",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-08-25T11:39:24+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/gradio-workflow-guide",
-  "title": "Conéctelo, ejecútelo, impleméntelo: flujos de trabajo de IA en Gradio",
-  "link": "https://huggingface.co/blog/gradio-workflow-guide",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-08-25T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/pwc-search",
-  "title": "Cómo los puntos finales, los trabajos y los depósitos de inferencia de caras abrazadas impulsan la búsqueda en documentos con código",
-  "link": "https://huggingface.co/blog/pwc-search",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-08-21T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/asr-benchmark-optimization",
-  "title": "Medición de la optimización de referencia en el reconocimiento de voz",
-  "link": "https://huggingface.co/blog/asr-benchmark-optimization",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-08-21T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/LiquidAI/lfm25-dspark",
-  "title": "Inferencia hasta 3,2 veces más rápida con LFM2.5-DSpark",
-  "link": "https://huggingface.co/blog/LiquidAI/lfm25-dspark",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-08-20T16:52:57+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/ibm-research/altk-evolve-hmm",
-  "title": "¿Cuánta memoria necesita realmente su agente?",
-  "link": "https://huggingface.co/blog/ibm-research/altk-evolve-hmm",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-08-18T18:09:38+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/multi-vector-encoder",
-  "title": "Modelos de integración multivectorial (interacción tardía) con transformadores de oraciones",
-  "link": "https://huggingface.co/blog/multi-vector-encoder",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-08-18T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/Dharma-AI/gpu-management-pt2",
-  "title": "Mismo cluster, 33 puntos más de utilización: lo que cambió fue el orden",
-  "link": "https://huggingface.co/blog/Dharma-AI/gpu-management-pt2",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-08-17T19:46:21+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/state-of-open-models-summer-2026",
-  "title": "Estado de los modelos abiertos: observaciones del verano de 2026",
-  "link": "https://huggingface.co/blog/state-of-open-models-summer-2026",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-08-14T00:00:00+00:00",
   "es": true
  }
 ]
