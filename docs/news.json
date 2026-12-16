@@ -1,5 +1,93 @@
 [
  {
+  "id": "https://www.theverge.com/?p=1057321",
+  "title": "OpenAI thinks AI agents need to get simpler",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+  "source": "The Verge IA",
+  "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real",
+  "date": "2026-12-16T16:33:19+00:00"
+ },
+ {
+  "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "title": "Advancing frontier cyber defense with Gemini Titanium",
+  "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "source": "Google AI",
+  "summary": "Gemini Titanium logo on a metallic blue background",
+  "date": "2026-12-16T16:00:00+00:00"
+ },
+ {
+  "id": "https://www.theverge.com/?p=1057449",
+  "title": "Photoshop and Lightroom will let you disable generative AI",
+  "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+  "source": "The Verge IA",
+  "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in r",
+  "date": "2026-12-16T15:45:27+00:00"
+ },
+ {
+  "id": "https://www.technologyreview.com/?p=1153039",
+  "title": "Bots have taken over the internet. The data confirms it",
+  "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+  "source": "MIT Technology Review IA",
+  "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a k",
+  "date": "2026-12-16T14:00:00+00:00"
+ },
+ {
+  "id": "https://www.technologyreview.com/?p=1148691",
+  "title": "Modernizing enterprise infrastructure for AI",
+  "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+  "source": "MIT Technology Review IA",
+  "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical sys",
+  "date": "2026-12-16T13:30:00+00:00"
+ },
+ {
+  "id": "https://www.theverge.com/?p=1057364",
+  "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+  "source": "The Verge IA",
+  "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New Yor",
+  "date": "2026-12-16T13:13:06+00:00"
+ },
+ {
+  "id": "https://www.theverge.com/?p=1056919",
+  "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+  "source": "The Verge IA",
+  "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is",
+  "date": "2026-12-16T13:00:00+00:00"
+ },
+ {
+  "id": "https://www.technologyreview.com/?p=1148156",
+  "title": "Making data security an advantage in the AI era",
+  "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+  "source": "MIT Technology Review IA",
+  "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental c",
+  "date": "2026-12-16T13:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+  "title": "Hugging Face Memo Series",
+  "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-12-16T12:20:44+00:00"
+ },
+ {
+  "id": "https://www.theverge.com/?p=1054844",
+  "title": "AI shopping is glitchy, messy, and maybe great for business",
+  "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+  "source": "The Verge IA",
+  "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed",
+  "date": "2026-12-16T12:00:00+00:00"
+ },
+ {
+  "id": "https://huggingface.co/blog/tokenizers-v1-release",
+  "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+  "link": "https://huggingface.co/blog/tokenizers-v1-release",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-12-16T00:00:00+00:00"
+ },
+ {
   "id": "https://www.theverge.com/?p=1057060",
   "title": "El uso del ordenador de Gemini ahora es gratis en Mac",
   "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
@@ -1248,105 +1336,6 @@
   "source": "Hugging Face",
   "summary": "",
   "date": "2026-09-30T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source",
-  "title": "Obtener la fuente correcta, no solo el hecho: verificación basada en la fuente para agentes MCP",
-  "link": "https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-09-29T13:07:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/Hcompany/holo4",
-  "title": "Holo4: potenciando agentes generalistas de uso informático",
-  "link": "https://huggingface.co/blog/Hcompany/holo4",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-09-28T09:44:05+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/rl-environments",
-  "title": "Bienvenido a RL Environments al centro",
-  "link": "https://huggingface.co/blog/rl-environments",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-09-28T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/evaleval-aisi",
-  "title": "Cómo el AISI del Reino Unido y EvalEval están haciendo que los resultados de referencia sean reproducibles",
-  "link": "https://huggingface.co/blog/evaleval-aisi",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-09-22T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/transformers-llama-cpp-quants",
-  "title": "Transformers ahora ejecuta cuantos llama.cpp",
-  "link": "https://huggingface.co/blog/transformers-llama-cpp-quants",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-09-22T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/omlx",
-  "title": "Jun Kim, creador y mantenedor de oMLX, se une a Hugging Face para apoyar a la comunidad MLX",
-  "link": "https://huggingface.co/blog/omlx",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-09-22T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/tokenizers-v1",
-  "title": "tokenizadores v1: codificar, decodificar y escalar, medidos",
-  "link": "https://huggingface.co/blog/tokenizers-v1",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-09-21T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/ibm-research/altk-evolve-consistency",
-  "title": "Su agente logró la tarea. ¿Lo volverá a hacer?",
-  "link": "https://huggingface.co/blog/ibm-research/altk-evolve-consistency",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-09-15T16:00:44+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/asyncgrpo-lora-hfjobs",
-  "title": "GRPO asíncrono con LoRA en trabajos HF: un depósito, un proxy y sin NCCL",
-  "link": "https://huggingface.co/blog/asyncgrpo-lora-hfjobs",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-09-10T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/gradio-workflow-1111",
-  "title": "Reconstrucción de AUTOMATIC1111 con el flujo de trabajo de Gradio",
-  "link": "https://huggingface.co/blog/gradio-workflow-1111",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-09-10T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/Hcompany/neomme",
-  "title": "NeoMME: un codificador multimodal, nativo y multilingüe eficiente",
-  "link": "https://huggingface.co/blog/Hcompany/neomme",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-09-03T13:13:48+00:00",
   "es": true
  }
 ]
