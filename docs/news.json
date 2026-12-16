@@ -1,91 +1,120 @@
 [
  {
+  "id": "https://www.theverge.com/?p=1057612",
+  "title": "Ya puedes hablar con Muse sobre las gafas inteligentes con IA de Meta",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+  "source": "The Verge IA",
+  "summary": "Meta está comenzando a implementar Muse en sus gafas inteligentes con IA en EE. UU. como una función beta que permite a los usuarios activar sus gafas con el nombre de Muse. Meta dice que puedes usarlo en gafas compatibles para cosas como configurar un recordatorio de venta para algo que ves mientras compras,",
+  "date": "2026-12-16T18:30:00+00:00",
+  "es": true
+ },
+ {
+  "id": "https://www.theverge.com/?p=1057620",
+  "title": "Google descarta el plan para obligar a las escuelas a permitir que los resúmenes de IA utilicen la búsqueda",
+  "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+  "source": "The Verge IA",
+  "summary": "Google ha revertido su política que exige descripciones generales de IA y otras funciones en productos centrados en la escuela en un acuerdo con la Comisión Federal de Comercio (FTC). El miércoles, el vicepresidente y director general de educación de Google, Chris Phillips, escribió en una publicación de blog que Google pronto permitiría que sch",
+  "date": "2026-12-16T18:20:59+00:00",
+  "es": true
+ },
+ {
   "id": "https://www.theverge.com/?p=1057321",
-  "title": "OpenAI thinks AI agents need to get simpler",
+  "title": "OpenAI cree que los agentes de IA deben simplificarse",
   "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
   "source": "The Verge IA",
-  "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real",
-  "date": "2026-12-16T16:33:19+00:00"
+  "summary": "Desde que el revuelo en torno a los agentes de IA se aceleró, la industria ha declarado un tema anual flexible para el desarrollo de la tecnología: estuvo el año de la ideación, el año de la experimentación, el año de la implementación y, más recientemente, el año en el que realmente seamos capaces de manejar datos reales.",
+  "date": "2026-12-16T16:33:19+00:00",
+  "es": true
  },
  {
   "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-  "title": "Advancing frontier cyber defense with Gemini Titanium",
+  "title": "Avanzando en la ciberdefensa fronteriza con Gemini Titanium",
   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
   "source": "Google AI",
-  "summary": "Gemini Titanium logo on a metallic blue background",
-  "date": "2026-12-16T16:00:00+00:00"
+  "summary": "Logotipo de Gemini Titanium sobre un fondo azul metálico",
+  "date": "2026-12-16T16:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://www.theverge.com/?p=1057449",
-  "title": "Photoshop and Lightroom will let you disable generative AI",
+  "title": "Photoshop y Lightroom te permitirán desactivar la IA generativa",
   "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
   "source": "The Verge IA",
-  "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in r",
-  "date": "2026-12-16T15:45:27+00:00"
+  "summary": "Después de incluir cada vez más IA generativa en sus aplicaciones Creative Cloud, Adobe ahora ofrece a los usuarios la posibilidad de bloquearlas por completo. La compañía está introduciendo una nueva configuración que desactiva \"todas las funciones de IA generativa en Creative Cloud\", comenzando con Photoshop y Lightroom, en r.",
+  "date": "2026-12-16T15:45:27+00:00",
+  "es": true
  },
  {
   "id": "https://www.technologyreview.com/?p=1153039",
-  "title": "Bots have taken over the internet. The data confirms it",
+  "title": "Los bots se han apoderado de Internet. Los datos lo confirman",
   "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
   "source": "MIT Technology Review IA",
-  "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a k",
-  "date": "2026-12-16T14:00:00+00:00"
+  "summary": "Internet nunca ha estado tan ocupado, pero al mismo tiempo se siente terriblemente solo. Esto podría deberse a que los robots ahora superan en número a los humanos por primera vez. Ése es el hallazgo principal de la última revisión anual realizada por la empresa global de Internet Cloudflare, una k",
+  "date": "2026-12-16T14:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://www.technologyreview.com/?p=1148691",
-  "title": "Modernizing enterprise infrastructure for AI",
+  "title": "Modernizar la infraestructura empresarial para la IA",
   "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
   "source": "MIT Technology Review IA",
-  "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical sys",
-  "date": "2026-12-16T13:30:00+00:00"
+  "summary": "Durante 15 años, dar prioridad a la nube fue el enfoque predominante para la TI empresarial. La presunción era que las nuevas cargas de trabajo pertenecían a la nube, a menos que hubiera una excepción convincente. Pero hoy en día, los líderes de TI están reevaluando esa estrategia y muchos buscan mantener los sistemas clave críticos para el negocio.",
+  "date": "2026-12-16T13:30:00+00:00",
+  "es": true
  },
  {
   "id": "https://www.theverge.com/?p=1057364",
-  "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+  "title": "Los estados demandan a los gigantes de la IA para detener el desarrollo \"ultrapeligroso\" de la IA",
   "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
   "source": "The Verge IA",
-  "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New Yor",
-  "date": "2026-12-16T13:13:06+00:00"
+  "summary": "Cuatro estados están demandando a algunas de las empresas de inteligencia artificial más grandes del mundo, incluidas OpenAI, Anthropic, Google, Meta y SpaceX, en un intento de detener el desarrollo de modelos de inteligencia artificial cada vez más poderosos que, según dicen, representan una amenaza para la seguridad pública. La demanda, reportada por primera vez por The New Yor",
+  "date": "2026-12-16T13:13:06+00:00",
+  "es": true
  },
  {
   "id": "https://www.theverge.com/?p=1056919",
-  "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+  "title": "Skydive de ChatGPT es una visión salvaje del futuro de las computadoras con IA",
   "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
   "source": "The Verge IA",
-  "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is",
-  "date": "2026-12-16T13:00:00+00:00"
+  "summary": "Normalmente soy reacio a hablar con la tecnología cuando existe una alternativa razonable. Pero después de haber usado el modo de control de voz Skydive de ChatGPT por un tiempo, estoy reconsiderando completamente esa postura. Es rápido y casi inquietante lo bueno que es y, lo mejor de todo, es un compañero silencioso. Paracaidismo es",
+  "date": "2026-12-16T13:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://www.technologyreview.com/?p=1148156",
-  "title": "Making data security an advantage in the AI era",
+  "title": "Hacer de la seguridad de los datos una ventaja en la era de la IA",
   "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
   "source": "MIT Technology Review IA",
-  "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental c",
-  "date": "2026-12-16T13:00:00+00:00"
+  "summary": "Desde acelerar el análisis hasta entrenar modelos más capaces, la inteligencia artificial promete ayudar a las empresas a extraer nuevo valor de sus datos. Pero a medida que las organizaciones buscan ampliar su uso de la IA junto con los inminentes mandatos de criptografía poscuántica, se enfrentan a una crisis fundamental.",
+  "date": "2026-12-16T13:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-  "title": "Hugging Face Memo Series",
+  "title": "Serie de notas de cara abrazada",
   "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-12-16T12:20:44+00:00"
+  "date": "2026-12-16T12:20:44+00:00",
+  "es": true
  },
  {
   "id": "https://www.theverge.com/?p=1054844",
-  "title": "AI shopping is glitchy, messy, and maybe great for business",
+  "title": "Las compras con IA tienen fallas, son complicadas y tal vez sean excelentes para los negocios",
   "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
   "source": "The Verge IA",
-  "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed",
-  "date": "2026-12-16T12:00:00+00:00"
+  "summary": "El espíritu empresarial estaba vivo y coleando en septiembre de 1916 en una nueva tienda de comestibles en Memphis, Tennessee. Allí, en la inauguración del primer Piggly Wiggly, se introdujo una nueva forma de comprar: los clientes caminaban por los pasillos, inspeccionaban las ofertas de la tienda y seleccionaban y compraban.",
+  "date": "2026-12-16T12:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/tokenizers-v1-release",
-  "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+  "title": "tokenizadores v1.0.0: Más rápido. Correcto. En todos lados.",
   "link": "https://huggingface.co/blog/tokenizers-v1-release",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-12-16T00:00:00+00:00"
+  "date": "2026-12-16T00:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://www.theverge.com/?p=1057060",
@@ -1318,24 +1347,6 @@
   "source": "Hugging Face",
   "summary": "",
   "date": "2026-10-03T22:56:48+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
-  "title": "AutoSynthData: generación de datos de capacitación para agentes empresariales",
-  "link": "https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-10-02T04:01:31+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/open-tts-leaderboard",
-  "title": "Tabla de clasificación Open TTS: evaluación escalable para conversión de texto a voz multilingüe y clonación de voz",
-  "link": "https://huggingface.co/blog/open-tts-leaderboard",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-09-30T00:00:00+00:00",
   "es": true
  }
 ]
