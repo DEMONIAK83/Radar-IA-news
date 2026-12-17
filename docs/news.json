@@ -1,5 +1,59 @@
 [
  {
+  "id": "https://huggingface.co/blog/allenai/molmo3-vllm",
+  "title": "Agregar segmentación y apuntamiento sin texto a vLLM para Molmo 3",
+  "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-12-17T19:24:18+00:00",
+  "es": true
+ },
+ {
+  "id": "https://www.theverge.com/?p=1058449",
+  "title": "La gente se está volviendo viral al convertir el GPT-6.3 Astra en una máquina de vigilancia",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+  "source": "The Verge IA",
+  "summary": "Desde adivinar PIN y leer labios hasta reconstruir documentos triturados y descifrar escritura a mano con el movimiento de un bolígrafo, el último modelo insignia de OpenAI parece tener una asombrosa habilidad para descubrir información que muchas personas probablemente preferirían mantener en privado. O eso es una explosión.",
+  "date": "2026-12-17T18:53:08+00:00",
+  "es": true
+ },
+ {
+  "id": "https://www.theverge.com/?p=1058421",
+  "title": "Ahora puedes usar Claude para dictar texto en otras aplicaciones y sitios web.",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+  "source": "The Verge IA",
+  "summary": "Una nueva función beta de escritura rápida en la aplicación de escritorio Claude le permite hacer que la IA escriba texto mientras habla directamente en otras aplicaciones en Windows, Mac y Linux, en lugar de copiar dictados de la aplicación Claude. Después de activar la escritura rápida en la configuración de Claude, puedes hacer clic en una t",
+  "date": "2026-12-17T18:12:25+00:00",
+  "es": true
+ },
+ {
+  "id": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+  "title": "Granite Switch 4.1.2: Ampliación de modelos Frontier con Granite Switch",
+  "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-12-17T17:52:43+00:00",
+  "es": true
+ },
+ {
+  "id": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+  "title": "Presentamos EmbeddingGemma para biomedicina",
+  "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+  "source": "Google AI",
+  "summary": "Incrustación de Gemma para Biomedicina",
+  "date": "2026-12-17T17:00:00+00:00",
+  "es": true
+ },
+ {
+  "id": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+  "title": "Pruebe la nueva aplicación Google Finance en iOS para obtener datos de mercado en tiempo real e información valiosa al instante.",
+  "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+  "source": "Google AI",
+  "summary": "La nueva aplicación Google Finance ya está en iOS. Realice un seguimiento de las carteras con datos en tiempo real y obtenga información instantánea de IA. Descarga la aplicación hoy.",
+  "date": "2026-12-17T17:00:00+00:00",
+  "es": true
+ },
+ {
   "id": "https://www.theverge.com/?p=1057751",
   "title": "Meredith Whittaker de Signal advierte que la IA podría acabar con los mensajes privados en dos años",
   "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
@@ -1293,60 +1347,6 @@
   "source": "Hugging Face",
   "summary": "",
   "date": "2026-10-21T16:04:43+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/hf-torchtpu",
-  "title": "Hugging Face ❤️ TorchTPU: TPU, de forma nativa",
-  "link": "https://huggingface.co/blog/hf-torchtpu",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-10-20T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/anylanguagemodel-1-0",
-  "title": "AnyLanguageModel 1.0: Un año de modelos locales en plataformas Apple",
-  "link": "https://huggingface.co/blog/anylanguagemodel-1-0",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-10-20T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/mps-pytorch-2-15",
-  "title": "MPS en PyTorch 2.15",
-  "link": "https://huggingface.co/blog/mps-pytorch-2-15",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-10-20T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/hf-torchneuron",
-  "title": "TorchNeuron: ejecutar modelos HF en AWS Trainium es más fácil que nunca",
-  "link": "https://huggingface.co/blog/hf-torchneuron",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-10-19T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/reflection-beam",
-  "title": "Welcome Beam: un modelo abierto 501B que puedes poseer, personalizar y escalar",
-  "link": "https://huggingface.co/blog/reflection-beam",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-10-16T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/swiss-ai/apertus-v15-release-notes",
-  "title": "Abrir notas de la versión 1.5",
-  "link": "https://huggingface.co/blog/swiss-ai/apertus-v15-release-notes",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-10-15T09:08:45+00:00",
   "es": true
  }
 ]
