@@ -1,5 +1,14 @@
 [
  {
+  "id": "https://www.technologyreview.com/?p=1153367",
+  "title": "Estos 10 gráficos muestran lo que cambiará en la IA en 2026",
+  "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+  "source": "MIT Technology Review IA",
+  "summary": "Ha sido un año loco para la IA. La tecnología se está utilizando para lanzar ciberataques masivos en todo el mundo, resolver algunos de los problemas matemáticos más difíciles e incluso mejorarse. Al mismo tiempo, el auge de la IA continúa concentrando el poder entre un puñado de países y c",
+  "date": "2026-12-17T09:40:09+00:00",
+  "es": true
+ },
+ {
   "id": "https://www.theverge.com/?p=1057612",
   "title": "Ya puedes hablar con Muse sobre las gafas inteligentes con IA de Meta",
   "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
@@ -1338,15 +1347,6 @@
   "source": "Hugging Face",
   "summary": "",
   "date": "2026-10-07T13:21:03+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/microsoft/thinkingbox",
-  "title": "El agente dijo que ya estaba hecho. La base de datos no está de acuerdo.",
-  "link": "https://huggingface.co/blog/microsoft/thinkingbox",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-10-03T22:56:48+00:00",
   "es": true
  }
 ]
