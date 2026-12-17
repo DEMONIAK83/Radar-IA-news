@@ -1,5 +1,50 @@
 [
  {
+  "id": "https://www.theverge.com/?p=1057751",
+  "title": "Meredith Whittaker de Signal advierte que la IA podría acabar con los mensajes privados en dos años",
+  "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+  "source": "The Verge IA",
+  "summary": "Hoy hablo con Meredith Whittaker, presidenta de Signal Foundation, la organización sin fines de lucro que supervisa la aplicación de mensajería cifrada Signal. Meredith también es cofundadora y asesora principal del AI Now Institute, un grupo independiente de investigación de IA. Y hasta hace poco, su exte",
+  "date": "2026-12-17T15:00:00+00:00",
+  "es": true
+ },
+ {
+  "id": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+  "title": "Lo que nos enseñaron los artistas sobre las herramientas creativas en 2026",
+  "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+  "source": "Google AI",
+  "summary": "Collage de desplazamiento de varias obras artísticas.",
+  "date": "2026-12-17T14:00:00+00:00",
+  "es": true
+ },
+ {
+  "id": "https://www.theverge.com/?p=1057810",
+  "title": "¿Quién es responsable de lo que hace un agente de IA con su dinero? nadie esta seguro",
+  "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+  "source": "The Verge IA",
+  "summary": "En los últimos meses, instituciones financieras como Citibank, Bank of America y JPMorgan Chase han advertido a sus clientes: si le da acceso a su cuenta a un agente de IA, no venga a llorar. A medida que los usuarios comienzan a dar acceso a los agentes a casi todo lo que hay en sus",
+  "date": "2026-12-17T13:30:00+00:00",
+  "es": true
+ },
+ {
+  "id": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+  "title": "Mapeo del ecosistema de evaluación de IA: experiencia, acceso y apertura",
+  "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-12-17T00:00:00+00:00",
+  "es": true
+ },
+ {
+  "id": "https://huggingface.co/blog/smolswarm",
+  "title": "SmolSwarm: aprendiendo a colaborar mediante la autodestilación",
+  "link": "https://huggingface.co/blog/smolswarm",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-12-17T00:00:00+00:00",
+  "es": true
+ },
+ {
   "id": "https://www.technologyreview.com/?p=1153367",
   "title": "Estos 10 gráficos muestran lo que cambiará en la IA en 2026",
   "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
@@ -1302,51 +1347,6 @@
   "source": "Hugging Face",
   "summary": "",
   "date": "2026-10-15T09:08:45+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/meta-muse-spark-open",
-  "title": "Bienvenido Muse Spark Open: modelo de mezcla de expertos multimodal de frontera de peso abierto de Meta",
-  "link": "https://huggingface.co/blog/meta-muse-spark-open",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-10-15T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/flux-3",
-  "title": "Bienvenido FLUX.3 Imagen Klein en Difusores",
-  "link": "https://huggingface.co/blog/flux-3",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-10-15T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
-  "title": "Ejecute agentes privados y rápidos en el dispositivo con LFM2.5-24B-A2B",
-  "link": "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-10-13T17:05:48+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/building-with-ml-intern",
-  "title": "El modelo que no existía, así que lo hiciste tú mismo.",
-  "link": "https://huggingface.co/blog/building-with-ml-intern",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-10-08T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/tiiuae/falcon-asr",
-  "title": "Presentamos el Falcon ASR",
-  "link": "https://huggingface.co/blog/tiiuae/falcon-asr",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-10-07T13:21:03+00:00",
   "es": true
  }
 ]
