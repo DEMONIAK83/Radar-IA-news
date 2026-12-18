@@ -1,5 +1,21 @@
 [
  {
+  "id": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+  "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+  "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-12-17T22:51:03+00:00"
+ },
+ {
+  "id": "https://www.theverge.com/?p=1058656",
+  "title": "Congress found a guy they’re madder at than Jensen Huang",
+  "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+  "source": "The Verge IA",
+  "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senator",
+  "date": "2026-12-17T21:56:23+00:00"
+ },
+ {
   "id": "https://huggingface.co/blog/allenai/molmo3-vllm",
   "title": "Agregar segmentación y apuntamiento sin texto a vLLM para Molmo 3",
   "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
@@ -1329,24 +1345,6 @@
   "source": "Hugging Face",
   "summary": "",
   "date": "2026-10-22T22:24:34+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization",
-  "title": "Cómo especializar el vocabulario de SLM puede reducir el costo de inferencia en un 77% en aplicaciones reales",
-  "link": "https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-10-21T17:35:36+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/amazon/profiling-torchneuron-part-1",
-  "title": "Profiling TorchNeuron (Parte 1): creación de perfiles a nivel de sistema en AWS Trainium.",
-  "link": "https://huggingface.co/blog/amazon/profiling-torchneuron-part-1",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-10-21T16:04:43+00:00",
   "es": true
  }
 ]
