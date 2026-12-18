@@ -1,19 +1,39 @@
 [
  {
+  "id": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+  "title": "ASR árabe con NVIDIA Nemotron 3.5 Transcribe: por qué es importante el lenguaje rápido",
+  "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-12-18T05:00:13+00:00",
+  "es": true
+ },
+ {
+  "id": "https://www.theverge.com/?p=1058774",
+  "title": "El enorme centro de datos de inteligencia artificial de Meta está poniendo a prueba la nueva ley de permisos del Congreso",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+  "source": "The Verge IA",
+  "summary": "Para alimentar el centro de datos planificado por Meta en la zona rural de Luisiana, la empresa de servicios públicos local Entergy quiere construir siete nuevas plantas de energía alimentadas por gas. Es un ejemplo atroz de cómo la IA, ávida de energía, podría cargar a los residentes cercanos con facturas de electricidad más altas cuando las empresas de servicios públicos intentan recuperar los costos de b.",
+  "date": "2026-12-18T02:01:55+00:00",
+  "es": true
+ },
+ {
   "id": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-  "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+  "title": "Ajuste de la decisión de NVIDIA Nemotron 3.5 para la transferencia de modelos en agentes",
   "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-12-17T22:51:03+00:00"
+  "date": "2026-12-17T22:51:03+00:00",
+  "es": true
  },
  {
   "id": "https://www.theverge.com/?p=1058656",
-  "title": "Congress found a guy they’re madder at than Jensen Huang",
+  "title": "El Congreso encontró a un tipo con el que están más enojados que Jensen Huang",
   "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
   "source": "The Verge IA",
-  "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senator",
-  "date": "2026-12-17T21:56:23+00:00"
+  "summary": "El Secretario de Comercio, Howard Lutnick, enfrentó a un panel bipartidista de senadores escéptico -y a menudo abiertamente desdeñoso- con energía \"LFG\". Pero durante tres horas, su intento de redirigir la culpa por el presunto contrabando de chips avanzados de Nvidia a China fracasó en su mayor parte. Senador",
+  "date": "2026-12-17T21:56:23+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/allenai/molmo3-vllm",
@@ -1327,24 +1347,6 @@
   "source": "Hugging Face",
   "summary": "",
   "date": "2026-10-27T17:16:52+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/torch-neuronx-model-support",
-  "title": "¿Su modelo se ejecuta en AWS Trainium? búscalo",
-  "link": "https://huggingface.co/blog/torch-neuronx-model-support",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-10-23T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/microsoft/thinkingbox-training",
-  "title": "Convertir la calificación de la base de datos en recompensas de RL: agentes posteriores a la capacitación con ThinkingBox",
-  "link": "https://huggingface.co/blog/microsoft/thinkingbox-training",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-10-22T22:24:34+00:00",
   "es": true
  }
 ]
