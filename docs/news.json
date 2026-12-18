@@ -1,5 +1,13 @@
 [
  {
+  "id": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+  "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+  "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+  "source": "Google AI",
+  "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+  "date": "2026-12-18T16:00:00+00:00"
+ },
+ {
   "id": "https://www.theverge.com/?p=1059029",
   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
   "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
@@ -1333,15 +1341,6 @@
   "id": "https://huggingface.co/blog/announcing-project-protostar",
   "title": "Anuncio del Proyecto ProtoStar: Preparar la ciencia financiada con fondos públicos para la IA",
   "link": "https://huggingface.co/blog/announcing-project-protostar",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-10-29T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/mistral-large4",
-  "title": "Bienvenido Le Chonk: Mistral Large 4 en Hugging Face",
-  "link": "https://huggingface.co/blog/mistral-large4",
   "source": "Hugging Face",
   "summary": "",
   "date": "2026-10-29T00:00:00+00:00",
