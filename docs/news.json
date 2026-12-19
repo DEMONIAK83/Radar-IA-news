@@ -1,5 +1,13 @@
 [
  {
+  "id": "https://www.theverge.com/?p=1059120",
+  "title": "The year AI got better, and the backlash got worse",
+  "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+  "source": "The Verge IA",
+  "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the pu",
+  "date": "2026-12-19T15:00:00+00:00"
+ },
+ {
   "id": "https://www.theverge.com/?p=1059453",
   "title": "Of course AI can’t make GTA VI",
   "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
@@ -1336,15 +1344,6 @@
   "source": "Hugging Face",
   "summary": "",
   "date": "2026-11-04T17:50:10+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/ibm-research/palette-deck-building",
-  "title": "Paleta: enseñar a un modelo pequeño a construir terrazas en su lenguaje de diseño",
-  "link": "https://huggingface.co/blog/ibm-research/palette-deck-building",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-11-03T16:35:36+00:00",
   "es": true
  }
 ]
