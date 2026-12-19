@@ -1,27 +1,48 @@
 [
  {
+  "id": "https://www.theverge.com/?p=1059712",
+  "title": "El control por voz Skydive de ChatGPT ahora está en Windows",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+  "source": "The Verge IA",
+  "summary": "OpenAI acaba de lanzar su modo de control de voz Skydive para computadoras con macOS a principios de esta semana, pero ahora está disponible en la aplicación de escritorio ChatGPT para Windows, anunció OpenAI hoy. La compañía también está abriendo el acceso de Skydive a planes ChatGPT más asequibles, al menos temporalmente.",
+  "date": "2026-12-18T23:04:08+00:00",
+  "es": true
+ },
+ {
+  "id": "https://www.theverge.com/?p=1059671",
+  "title": "La FTC y el DOJ dicen que las adquisiciones inversas deben pasar por una revisión antimonopolio",
+  "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+  "source": "The Verge IA",
+  "summary": "Los acuerdos en los que una empresa adquiere talento y tecnología de otra se han vuelto comunes entre los gigantes tecnológicos que se tragan a las nuevas empresas, particularmente en la era de la inteligencia artificial. Ahora la Comisión Federal de Comercio (FTC) y el Departamento de Justicia (DOJ) emitieron una declaración de política sobre estos \"rev",
+  "date": "2026-12-18T22:37:33+00:00",
+  "es": true
+ },
+ {
   "id": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-  "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+  "title": "Resumen del año 2026 de Google: avances en la investigación para la era agente",
   "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
   "source": "Google AI",
-  "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
-  "date": "2026-12-18T16:00:00+00:00"
+  "summary": "Collage de imágenes de la investigación de 2026, que incluyen un robot en una cocina, un colibrí y mosaicos para Gemini Neon y Gemma 4.",
+  "date": "2026-12-18T16:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://www.theverge.com/?p=1059029",
-  "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+  "title": "Anthropic quiere que los científicos prueben los miles de \"descubrimientos\" biológicos de Claude",
   "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
   "source": "The Verge IA",
-  "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. ",
-  "date": "2026-12-18T13:00:03+00:00"
+  "summary": "Anthropic dice que sus agentes Claude AI han generado \"decenas de miles\" de descubrimientos potenciales en biología. Ahora, la compañía necesita científicos humanos que ayuden a probar las \"conjeturas\" de Claude en el mundo real, y está ofreciendo hasta 100 millones de dólares en subvenciones para animarlos a hacerlo.",
+  "date": "2026-12-18T13:00:03+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/qwen4-harness-adapters",
-  "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+  "title": "Los mejores adaptadores de arnés Qwen4: un único adaptador LoRA para una codificación agente eficiente en todos los niveles de razonamiento",
   "link": "https://huggingface.co/blog/qwen4-harness-adapters",
   "source": "Hugging Face",
   "summary": "",
-  "date": "2026-12-18T00:00:00+00:00"
+  "date": "2026-12-18T00:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
@@ -1326,24 +1347,6 @@
   "source": "Hugging Face",
   "summary": "",
   "date": "2026-11-03T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
-  "title": "Granite Switch 4.1.1: actualice los modelos como actualiza el software",
-  "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-10-29T13:37:07+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/announcing-project-protostar",
-  "title": "Anuncio del Proyecto ProtoStar: Preparar la ciencia financiada con fondos públicos para la IA",
-  "link": "https://huggingface.co/blog/announcing-project-protostar",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-10-29T00:00:00+00:00",
   "es": true
  }
 ]
