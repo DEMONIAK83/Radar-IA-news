@@ -1,5 +1,21 @@
 [
  {
+  "id": "https://www.theverge.com/?p=1059453",
+  "title": "Of course AI can’t make GTA VI",
+  "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+  "source": "The Verge IA",
+  "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted",
+  "date": "2026-12-19T14:00:00+00:00"
+ },
+ {
+  "id": "https://www.theverge.com/?p=1059462",
+  "title": "Our favorite Installer things of 2026",
+  "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+  "source": "The Verge IA",
+  "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and",
+  "date": "2026-12-19T13:00:00+00:00"
+ },
+ {
   "id": "https://www.theverge.com/?p=1059712",
   "title": "El control por voz Skydive de ChatGPT ahora está en Windows",
   "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
@@ -1329,24 +1345,6 @@
   "source": "Hugging Face",
   "summary": "",
   "date": "2026-11-03T16:35:36+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/cwe-bench",
-  "title": "CWE-bench v2: Más cobertura, calidad y transparencia",
-  "link": "https://huggingface.co/blog/cwe-bench",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-11-03T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/transformers-mic",
-  "title": "Contratos de integración del modelo de transformadores",
-  "link": "https://huggingface.co/blog/transformers-mic",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-11-03T00:00:00+00:00",
   "es": true
  }
 ]
