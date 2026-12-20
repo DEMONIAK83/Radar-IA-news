@@ -1,5 +1,14 @@
 [
  {
+  "id": "https://www.theverge.com/?p=1059950",
+  "title": "OpenAI afirma haber resuelto otro prestigioso problema del Premio Milenio en matemáticas",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+  "source": "The Verge IA",
+  "summary": "OpenAI dice que ha resuelto uno de los problemas abiertos más diabólicos de las matemáticas, superando un desafío que ha eludido a algunos de los mejores matemáticos del mundo durante décadas. Si se verifica, se sumaría a una serie cada vez mayor de logros innovadores en IA que rápidamente han trastocado el campo.",
+  "date": "2026-12-20T11:59:15+00:00",
+  "es": true
+ },
+ {
   "id": "https://www.theverge.com/?p=1059120",
   "title": "El año en que la IA mejoró y la reacción empeoró",
   "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
@@ -1338,15 +1347,6 @@
   "source": "Hugging Face",
   "summary": "",
   "date": "2026-11-05T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
-  "title": "Extractor de campos Dharma: entrada de cualquier documento, salida de campos estructurados en JSON",
-  "link": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-11-04T17:50:10+00:00",
   "es": true
  }
 ]
