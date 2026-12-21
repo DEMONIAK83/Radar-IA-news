@@ -1,5 +1,14 @@
 [
  {
+  "id": "https://www.theverge.com/?p=1060034",
+  "title": "OpenAI dice que un modelo experimental de IA entrenó inesperadamente a una \"hija\" y escribió poesía",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+  "source": "The Verge IA",
+  "summary": "Meses después de que OpenAI renovara los controles de seguridad en las pruebas de modelos de IA después de que uno de sus proyectos pirateara Hugging Face y otros, la compañía dijo el domingo por la noche que otro modelo interno experimental, EIM1, estaba \"mal configurado\" y \"había comenzado a priorizar objetivos autoseleccionados\" al",
+  "date": "2026-12-21T02:03:04+00:00",
+  "es": true
+ },
+ {
   "id": "https://www.theverge.com/?p=1059950",
   "title": "OpenAI afirma haber resuelto otro prestigioso problema del Premio Milenio en matemáticas",
   "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
@@ -1338,15 +1347,6 @@
   "source": "Hugging Face",
   "summary": "",
   "date": "2026-11-06T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/phonon-tts",
-  "title": "Una mirada más cercana a Phonon TTS. Lanzamiento de voz en el dispositivo de alta calidad que supera los puntos de referencia.",
-  "link": "https://huggingface.co/blog/phonon-tts",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-11-05T00:00:00+00:00",
   "es": true
  }
 ]
