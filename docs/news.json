@@ -1,5 +1,23 @@
 [
  {
+  "id": "https://www.theverge.com/?p=1060680",
+  "title": "El escándalo de Nvidia impulsa al Congreso a tomar medidas enérgicas contra las exportaciones de chips",
+  "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+  "source": "The Verge IA",
+  "summary": "El Congreso envió tres proyectos de ley de control de exportaciones de chips al escritorio del presidente Donald Trump a raíz de un enorme escándalo de seguridad en Nvidia que unió a los legisladores en las últimas semanas del año. La Cámara votó 331-0 el lunes para enviar un paquete que incluye la Ley AI OVERWATCH, la M",
+  "date": "2026-12-21T23:05:26+00:00",
+  "es": true
+ },
+ {
+  "id": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+  "title": "70 de nuestros consejos e indicaciones más útiles de 2026",
+  "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+  "source": "Google AI",
+  "summary": "Banner animado de resumen de 2026 que incluye titulares de \"Consejos para\" en nueve temas además de hacer coincidir objetos cotidianos en 3D.",
+  "date": "2026-12-21T16:00:00+00:00",
+  "es": true
+ },
+ {
   "id": "https://www.technologyreview.com/?p=1154381",
   "title": "¿Por qué los biólogos intuyen que la IA se prepara para el futuro?",
   "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
@@ -1329,24 +1347,6 @@
   "source": "Google AI",
   "summary": "Una interfaz de usuario que muestra el mensaje \"¿Qué puedo hacer por usted?\" encima de un cuadro de entrada que contiene el texto de marcador de posición \"Describir una tarea\".",
   "date": "2026-11-17T17:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/openrouter",
-  "title": "Hugging Face y OpenRouter unen fuerzas para hacer que los modelos de peso abierto sean fáciles de ejecutar",
-  "link": "https://huggingface.co/blog/openrouter",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-11-16T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-  "title": "LLMON: un lenguaje de marcado nativo de LLM, ahora en Granite 4.1 3B y 8B",
-  "link": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-11-12T19:07:35+00:00",
   "es": true
  }
 ]
