@@ -1,5 +1,45 @@
 [
  {
+  "id": "https://www.theverge.com/?p=1061986",
+  "title": "Claude is refusing to do a ton of math now",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+  "source": "The Verge IA",
+  "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain",
+  "date": "2026-12-23T15:13:22+00:00"
+ },
+ {
+  "id": "https://www.theverge.com/?p=1061968",
+  "title": "Friend’s AI pendant is now $999 per month",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+  "source": "The Verge IA",
+  "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been red",
+  "date": "2026-12-23T14:03:21+00:00"
+ },
+ {
+  "id": "https://www.theverge.com/?p=1061155",
+  "title": "Meta is glasslighting me on smart glasses privacy",
+  "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+  "source": "The Verge IA",
+  "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the featu",
+  "date": "2026-12-23T12:30:00+00:00"
+ },
+ {
+  "id": "https://www.theverge.com/?p=1055139",
+  "title": "No human in the loop",
+  "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+  "source": "The Verge IA",
+  "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-",
+  "date": "2026-12-23T12:00:00+00:00"
+ },
+ {
+  "id": "https://www.theverge.com/?p=1061905",
+  "title": "This $99 phone has a vibe-codable OS",
+  "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+  "source": "The Verge IA",
+  "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, ",
+  "date": "2026-12-23T10:39:56+00:00"
+ },
+ {
   "id": "https://www.theverge.com/?p=1061790",
   "title": "Grammarly resuelve una demanda de los autores por su función de 'revisión de expertos' de IA",
   "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
@@ -1302,51 +1342,6 @@
   "source": "Hugging Face",
   "summary": "",
   "date": "2026-11-23T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/inkling2mini",
-  "title": "Bienvenido Inkling 2 Mini, rendimiento de vanguardia para su configuración local",
-  "link": "https://huggingface.co/blog/inkling2mini",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-11-20T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/harness-adapters-at-scale",
-  "title": "Presentamos adaptadores de arnés: adapta tu modelo favorito a tu arnés para mejorar el rendimiento y el coste",
-  "link": "https://huggingface.co/blog/harness-adapters-at-scale",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-11-20T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-  "title": "Presentamos la recuperación de herramientas en la API de Gemini",
-  "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-  "source": "Google AI",
-  "summary": "Chispa de Géminis sobre un fondo espacial",
-  "date": "2026-11-19T18:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-  "title": "Walter Isaacson sobre la curiosidad y la creatividad en la era de la IA.",
-  "link": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-  "source": "Google AI",
-  "summary": "Walter Isaacson se une a Google para analizar cómo los mayores innovadores de la historia inspiran la creatividad y el juicio humano en la era de la IA. Mira el episodio.",
-  "date": "2026-11-19T17:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-  "title": "DaisyRose-27B: superando la frontera de la eficiencia posterior al entrenamiento",
-  "link": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-11-18T19:54:56+00:00",
   "es": true
  }
 ]
