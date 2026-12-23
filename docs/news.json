@@ -1,11 +1,21 @@
 [
  {
+  "id": "https://www.theverge.com/?p=1061790",
+  "title": "Grammarly resuelve una demanda de los autores por su función de 'revisión de expertos' de IA",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+  "source": "The Verge IA",
+  "summary": "La empresa matriz de Grammarly, Superhuman, acordó pagar entre 3 y 3,5 millones de dólares para resolver una demanda sobre su función de inteligencia artificial \"Expert Review\" que utilizó los nombres de los miembros del personal de Verge y otros expertos sin permiso. La periodista Julia Angwin presentó anteriormente la demanda colectiva",
+  "date": "2026-12-22T22:54:35+00:00",
+  "es": true
+ },
+ {
   "id": "https://www.theverge.com/?p=1061344",
-  "title": "Mathematicians challenge OpenAI to show its receipts",
+  "title": "Los matemáticos desafían a OpenAI a mostrar sus recibos",
   "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
   "source": "The Verge IA",
-  "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properl",
-  "date": "2026-12-22T19:43:10+00:00"
+  "summary": "OpenAI y Anthropic afirman haber resuelto algunos de los problemas matemáticos más grandes del mundo. Pero parecen reacios a seguir la regla cardinal de este campo - \"muestra tu trabajo\", un paso básico que cualquier profesional serio debería conocer - y parecen haber renunciado incluso a realizar trabajos adecuados.",
+  "date": "2026-12-22T19:43:10+00:00",
+  "es": true
  },
  {
   "id": "https://www.theverge.com/?p=1060907",
@@ -1337,15 +1347,6 @@
   "source": "Hugging Face",
   "summary": "",
   "date": "2026-11-18T19:54:56+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-  "title": "Por qué su trabajo de ajuste lleva más tiempo de lo que dicen los FLOP",
-  "link": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-11-18T18:53:43+00:00",
   "es": true
  }
 ]
