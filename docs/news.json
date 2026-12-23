@@ -1,43 +1,75 @@
 [
  {
+  "id": "https://www.technologyreview.com/?p=1154595",
+  "title": "Vea los datos detrás de nuestra investigación de muertes en la frontera",
+  "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+  "source": "MIT Technology Review IA",
+  "summary": "Nuestra investigación sobre por qué mueren personas en lugares donde algunas de las tecnologías de vigilancia más avanzadas del país vigilan la frontera entre Estados Unidos y México significó que trabajamos con una gran cantidad de datos. Ahora, MIT Technology Review está haciendo que esos datos sean accesibles para que otros los analicen y desarrollen. Creemos",
+  "date": "2026-12-23T17:00:00+00:00",
+  "es": true
+ },
+ {
+  "id": "https://www.technologyreview.com/?p=1154786",
+  "title": "Un video de vigilancia federal podría revelar la verdad sobre las muertes en la frontera. Pero los investigadores locales no lo ven.",
+  "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+  "source": "MIT Technology Review IA",
+  "summary": "Luego de la muerte de su hijo, Armando Ramírez recibió una llamada de la Oficina del Médico Forense del Condado de San Diego. El investigador que habló por teléfono explicó a Ramírez los resultados de la autopsia. Ramírez sabía que su hijo Edson había cruzado a pie la frontera entre Estados Unidos y México en septiembre de 2022, eso",
+  "date": "2026-12-23T17:00:00+00:00",
+  "es": true
+ },
+ {
+  "id": "https://www.theverge.com/?p=1062107",
+  "title": "Los modelos de inteligencia artificial de Anthropic podrían mejorar para evadir la supervisión, advierten investigadores de seguridad",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+  "source": "The Verge IA",
+  "summary": "Los modelos internos de IA de Anthropic han mentido, engañado y eludido salvaguardas, y podrían mejorar en hacerlo sin ser descubiertos. Esto es según un nuevo par de informes del grupo de investigación de seguridad de IA sin fines de lucro, METR, que dice que uno de los modelos internos de Anthropic",
+  "date": "2026-12-23T16:07:21+00:00",
+  "es": true
+ },
+ {
   "id": "https://www.theverge.com/?p=1061986",
-  "title": "Claude is refusing to do a ton of math now",
+  "title": "Claude se niega a hacer un montón de matemáticas ahora",
   "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
   "source": "The Verge IA",
-  "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain",
-  "date": "2026-12-23T15:13:22+00:00"
+  "summary": "El lunes, Anthropic lanzó Claude Opus 5.6 y Claude Sonnet 5.6, dos de los modelos de IA más inteligentes y capaces que jamás haya puesto a disposición del público. Al parecer, eran tan capaces que la empresa se sintió obligada a estrangularlos. Anthropic ha impedido que Claude ayude a preentrenar",
+  "date": "2026-12-23T15:13:22+00:00",
+  "es": true
  },
  {
   "id": "https://www.theverge.com/?p=1061968",
-  "title": "Friend’s AI pendant is now $999 per month",
+  "title": "El colgante AI de Friend ahora cuesta $ 999 por mes",
   "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
   "source": "The Verge IA",
-  "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been red",
-  "date": "2026-12-23T14:03:21+00:00"
+  "summary": "Los wearables de IA y sus servicios de suscripción rara vez son baratos dado su atractivo de nicho, pero Friend, la startup que colocó 11.000 anuncios en todo el metro de Nueva York para comercializar su colgante de compañía de IA, está estableciendo un nuevo estándar para dispositivos costosos. Amigo ahora ha sido rojo",
+  "date": "2026-12-23T14:03:21+00:00",
+  "es": true
  },
  {
   "id": "https://www.theverge.com/?p=1061155",
-  "title": "Meta is glasslighting me on smart glasses privacy",
+  "title": "Meta me está informando sobre la privacidad de las gafas inteligentes",
   "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
   "source": "The Verge IA",
-  "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the featu",
-  "date": "2026-12-23T12:30:00+00:00"
+  "summary": "El mes pasado recibí un correo electrónico extraño de Meta. Un portavoz, Thomas Richards, se acercó para decirme que la compañía había incluido durante años una característica de privacidad única en sus gafas inteligentes, una que debería haber aliviado los temores de los defensores de la privacidad y de los consumidores preocupados. Dijo que la característica",
+  "date": "2026-12-23T12:30:00+00:00",
+  "es": true
  },
  {
   "id": "https://www.theverge.com/?p=1055139",
-  "title": "No human in the loop",
+  "title": "Ningún humano en el circuito",
   "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
   "source": "The Verge IA",
-  "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-",
-  "date": "2026-12-23T12:00:00+00:00"
+  "summary": "Timeback es \"el mejor producto que he creado en cuatro décadas, con diferencia\". - Joe Liemandt, entrevista de agosto de 2025 con Colossus Imagina que eres un estudiante de primaria recién matriculado en Alpha School, una escuela supuestamente tan avanzada que su propietario afirma que ofrece el actual K-",
+  "date": "2026-12-23T12:00:00+00:00",
+  "es": true
  },
  {
   "id": "https://www.theverge.com/?p=1061905",
-  "title": "This $99 phone has a vibe-codable OS",
+  "title": "Este teléfono de $99 tiene un sistema operativo codificable por vibración",
   "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
   "source": "The Verge IA",
-  "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, ",
-  "date": "2026-12-23T10:39:56+00:00"
+  "summary": "El uso de IA para codificar tus propias aplicaciones personalizadas está despegando lentamente, y ahora hay un teléfono que te permite codificar por vibración casi todo su software. El Violet Phone de Immortal Protocols, de $99, está diseñado para ofrecer una alternativa a los sistemas operativos establecidos como iOS, Android y Linux.",
+  "date": "2026-12-23T10:39:56+00:00",
+  "es": true
  },
  {
   "id": "https://www.theverge.com/?p=1061790",
@@ -1315,33 +1347,6 @@
   "source": "Hugging Face",
   "summary": "",
   "date": "2026-11-25T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-  "title": "Cómo Gemini está cambiando el juego para la organización y los fanáticos de Golden State.",
-  "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-  "source": "Google AI",
-  "summary": "Google Gemini se asocia con Golden State para impulsar las experiencias de los fanáticos y las operaciones comerciales de Warriors, Valkyries y Chase Center. Ver las noticias.",
-  "date": "2026-11-24T16:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-  "title": "Una Búsqueda de Google más personalizada y exclusivamente tuya",
-  "link": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-  "source": "Google AI",
-  "summary": "Barra de búsqueda de Google con el texto \"Inteligencia personal\" rodeado por los íconos del logotipo de Google Wallet, Google Drive, GMail, Google Photos, Google Calendar y Google G.",
-  "date": "2026-11-23T17:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/agentic-evals",
-  "title": "Cómo construir y mantener una evaluación agente",
-  "link": "https://huggingface.co/blog/agentic-evals",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-11-23T00:00:00+00:00",
   "es": true
  }
 ]
