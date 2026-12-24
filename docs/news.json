@@ -1,5 +1,41 @@
 [
  {
+  "id": "https://www.theverge.com/?p=1062683",
+  "title": "Los empleados de Meta sabían que las respuestas de IA podrían \"alejar el tráfico de los editores\"",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+  "source": "The Verge IA",
+  "summary": "Un documento no redactado en la demanda por derechos de autor entre la revista Entrepreneur y Meta cita directamente a los empleados de Meta discutiendo el riesgo que sus modelos de IA representaban para los sitios web en los que estaban siendo entrenados. Uno admitió que \"nos estamos beneficiando de su contenido sin compartir el be",
+  "date": "2026-12-24T13:08:03+00:00",
+  "es": true
+ },
+ {
+  "id": "https://www.theverge.com/?p=1058124",
+  "title": "El cielo nocturno no es tu granja de servidores",
+  "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+  "source": "The Verge IA",
+  "summary": "Todo el mundo odia los centros de datos. O al menos todo el mundo odia tener centros de datos cerca. Pero aparentemente todos queremos más y más potencia informática, entonces, ¿cuál es la solución? ¿Por qué no simplemente destruir los centros de datos donde no vive nadie? Ponlos en órbita. Problema resuelto. Eso es lo que hace SpaceX.",
+  "date": "2026-12-24T12:00:00+00:00",
+  "es": true
+ },
+ {
+  "id": "https://www.theverge.com/?p=1062640",
+  "title": "OpenAI reanuda las pruebas del modelo que escribió poesía y celebró una boda",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+  "source": "The Verge IA",
+  "summary": "OpenAI dice que está probando una vez más su modelo experimental EIM-1 \"bajo condiciones más restrictivas\". El modelo se detuvo previamente después de que OpenAI descubriera que los agentes tenían acceso a Internet que se suponía que no debían tener y habían comenzado a componer poesía, proponer matrimonio e incluso nombrar.",
+  "date": "2026-12-24T10:50:37+00:00",
+  "es": true
+ },
+ {
+  "id": "https://www.technologyreview.com/?p=1151655",
+  "title": "La IA está dando a las personas un caso extremo de shock futuro",
+  "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+  "source": "MIT Technology Review IA",
+  "summary": "En agosto pasado, Louis Hyman, profesor de historia en la Universidad Johns Hopkins, estaba en la playa de Ocean City, Maryland, jugando con su hijo. Mientras Hyman descansaba y disfrutaba de un momento agradable, Claude, el software de inteligencia artificial de Anthropic, trabajaba arduamente organizando lo que resultaría ser un",
+  "date": "2026-12-24T10:00:00+00:00",
+  "es": true
+ },
+ {
   "id": "https://www.technologyreview.com/?p=1154595",
   "title": "Vea los datos detrás de nuestra investigación de muertes en la frontera",
   "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
@@ -1311,42 +1347,6 @@
   "source": "Hugging Face",
   "summary": "",
   "date": "2026-11-28T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/video-trainium3",
-  "title": "Llevando Trainium3 a la pista: generando vídeos con LTX-2.5",
-  "link": "https://huggingface.co/blog/video-trainium3",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-11-27T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-  "title": "Presentamos el panel de referencia llama.cpp para AMD Ryzen y Radeon",
-  "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-11-26T11:37:17+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/training-swarms",
-  "title": "Enjambres, bandadas, pandillas: cómo construir, entrenar y evaluar sistemas multiagente",
-  "link": "https://huggingface.co/blog/training-swarms",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-11-26T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-  "title": "Inferencia de escalada Inkling 2 Mini en un RTX PRO 6000",
-  "link": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-11-25T00:00:00+00:00",
   "es": true
  }
 ]
