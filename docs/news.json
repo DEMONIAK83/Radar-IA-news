@@ -1,5 +1,14 @@
 [
  {
+  "id": "https://www.theverge.com/?p=1063167",
+  "title": "Anthropic elimina la función Claude que escaneaba silenciosamente sus dispositivos",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+  "source": "The Verge IA",
+  "summary": "Anthropic eliminó un módulo intrusivo de la aplicación Claude Desktop que se usaba para recopilar información silenciosamente sobre los dispositivos de algunos usuarios, luego de una reacción violenta que describía la función de inspección como \"spyware\". El módulo no revelado \"Umber Finch\" fue descubierto por un desarrollador chino",
+  "date": "2026-12-29T11:11:29+00:00",
+  "es": true
+ },
+ {
   "id": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
   "title": "Seis formas de cumplir tus propósitos para 2027 con la Búsqueda",
   "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
@@ -1338,15 +1347,6 @@
   "source": "Hugging Face",
   "summary": "",
   "date": "2026-12-02T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://www.technologyreview.com/?p=1148615",
-  "title": "Construyendo la próxima red cognitiva",
-  "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-  "source": "MIT Technology Review IA",
-  "summary": "Durante décadas, la computación binaria clásica ha formado la base de la tecnología digital moderna. Este sistema determinista basado en reglas es muy preciso y predecible, perfecto para lógica matemática, hojas de cálculo y gestión de bases de datos. Pero las cargas de trabajo actuales son mucho más ambiguas",
-  "date": "2026-12-01T15:00:00+00:00",
   "es": true
  }
 ]
