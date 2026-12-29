@@ -1,5 +1,50 @@
 [
  {
+  "id": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+  "title": "60 de nuestros anuncios más importantes en 2026",
+  "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+  "source": "Google AI",
+  "summary": "Gran color crema 2026 sobre una cuadrícula oscura de bloques de colores animados en 3D que muestran imágenes de lanzamiento de productos, hardware e inteligencia artificial de Google.",
+  "date": "2026-12-29T15:00:00+00:00",
+  "es": true
+ },
+ {
+  "id": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+  "title": "Las últimas novedades sobre IA que anunciamos en diciembre de 2026",
+  "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+  "source": "Google AI",
+  "summary": "Arco curvo que resalta los modelos creativos y de Frontier sobre las tarjetas de Gemini Titanium, Nano Banana 3 y Lyria 4 en azul claro.",
+  "date": "2026-12-29T15:00:00+00:00",
+  "es": true
+ },
+ {
+  "id": "https://www.theverge.com/?p=1063188",
+  "title": "PlayStation lleva meses entrenando IA con tus datos personales",
+  "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+  "source": "The Verge IA",
+  "summary": "Es posible que Sony haya estado utilizando datos personales que recopila automáticamente de las cuentas de PlayStation para entrenar sus sistemas de inteligencia artificial durante los últimos meses, a pesar de informar a los usuarios del cambio apenas la semana pasada. Según una notificación enviada a los propietarios de PlayStation (incluido el editor de Verge, Tom Warr",
+  "date": "2026-12-29T13:57:14+00:00",
+  "es": true
+ },
+ {
+  "id": "https://www.theverge.com/?p=1058674",
+  "title": "La suite ofimática de Claude es un paso lógico hacia la degradación del lugar de trabajo",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+  "source": "The Verge IA",
+  "summary": "La versión de Claude de Google Docs tiene mucho sentido. Si pasas mucho tiempo con Claude en el trabajo y conozco gente que lo hace, ¿por qué no tener un lugar práctico para crear documentos que se puedan compartir junto con el chatbot? Pero algo resbaladizo me molestó cuando intenté usar el o de Claude.",
+  "date": "2026-12-29T13:00:00+00:00",
+  "es": true
+ },
+ {
+  "id": "https://www.theverge.com/?p=1062287",
+  "title": "Una guía de los grandes planes del Congreso para las Big Tech",
+  "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+  "source": "The Verge IA",
+  "summary": "Los demócratas hablaron mucho en las elecciones de mitad de período de 2026 sobre la regulación de las grandes tecnologías y la inteligencia artificial. El 3 de enero tendrán la oportunidad de poner esos planes en acción. Las elecciones estuvieron dominadas por mensajes sobre responsabilidad y asequibilidad, algunos de los cuales estaban relacionados con temores.",
+  "date": "2026-12-29T13:00:00+00:00",
+  "es": true
+ },
+ {
   "id": "https://www.theverge.com/?p=1063167",
   "title": "Anthropic elimina la función Claude que escaneaba silenciosamente sus dispositivos",
   "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
@@ -1302,51 +1347,6 @@
   "source": "Google AI",
   "summary": "iframe que muestra un activo de héroe moviéndose a través de tarjetas de imágenes que representan diferentes actualizaciones de noticias de IA",
   "date": "2026-12-03T17:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-  "title": "3 tendencias navideñas de Géminis y sugerencias para probar",
-  "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-  "source": "Google AI",
-  "summary": "Tres tarjetas superpuestas en ángulo, una al lado de la otra: regalos navideños envueltos debajo de un árbol a la izquierda, una persona tomando una foto de los ingredientes para cocinar con un teléfono inteligente en el centro y una vista de una ciudad desde la ventana de un avión con un mensaje de texto a la derecha.",
-  "date": "2026-12-03T14:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://www.technologyreview.com/?p=1148873",
-  "title": "Repensar la gobernanza de la IA a escala",
-  "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-  "source": "MIT Technology Review IA",
-  "summary": "La regla de oro del buen diseño es: las soluciones más sofisticadas son casi invisibles. Un sistema de transporte bien diseñado lleva a los pasajeros a donde necesitan ir sin tener que descifrar señales crípticas. Una máquina cuidadosamente diseñada muestra controles operativos donde los usuarios en",
-  "date": "2026-12-03T14:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://www.technologyreview.com/?p=1148908",
-  "title": "Construyendo para dos modos complementarios de trabajo de IA",
-  "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-  "source": "MIT Technology Review IA",
-  "summary": "Para decidir cuánta autoridad conceder a un sistema de IA, primero pregunte si tener un ser humano en el circuito realmente mejoraría el resultado. Con Gartner prediciendo que la IA resolverá el 80% de los problemas comunes de servicio al cliente para 2029, más empresas están sopesando dónde trazar la línea entre",
-  "date": "2026-12-03T14:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-  "title": "EVA-Bench se vuelve multilingüe: lo que las puntuaciones en inglés no te dicen",
-  "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-12-02T15:06:47+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/voice-code-bench",
-  "title": "Voice Code Bench se une a la clasificación Open ASR",
-  "link": "https://huggingface.co/blog/voice-code-bench",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-12-02T00:00:00+00:00",
   "es": true
  }
 ]
