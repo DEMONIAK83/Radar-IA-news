@@ -1,5 +1,14 @@
 [
  {
+  "id": "https://www.theverge.com/?p=1063402",
+  "title": "El jefe de IA de Meta llamó a los humanos \"estúpidos\" y predijo una sociedad post-IA donde los humanos no trabajarán",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+  "source": "The Verge IA",
+  "summary": "Alexandr Wang, jefe de IA de Meta, de 29 años, dijo a una sala de fundadores de startups en un evento privado este año que la IA que su compañía y otras están desarrollando \"obviamente\" superaría sus capacidades en algún momento, informa The New York Times. En una grabación obtenida por el periódico,",
+  "date": "2026-12-29T22:44:41+00:00",
+  "es": true
+ },
+ {
   "id": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
   "title": "60 de nuestros anuncios más importantes en 2026",
   "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
@@ -1338,15 +1347,6 @@
   "source": "Google AI",
   "summary": "Vista previa de cambios de herramientas y instrucciones en mitad de una conversación",
   "date": "2026-12-03T18:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-  "title": "Las últimas novedades sobre IA que anunciamos en noviembre de 2026",
-  "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-  "source": "Google AI",
-  "summary": "iframe que muestra un activo de héroe moviéndose a través de tarjetas de imágenes que representan diferentes actualizaciones de noticias de IA",
-  "date": "2026-12-03T17:00:00+00:00",
   "es": true
  }
 ]
