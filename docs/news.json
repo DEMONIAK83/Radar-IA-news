@@ -1,5 +1,41 @@
 [
  {
+  "id": "https://www.theverge.com/?p=1063534",
+  "title": "El FBI está investigando la violación del código de inteligencia artificial Gemini de Google",
+  "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+  "source": "The Verge IA",
+  "summary": "Según se informa, el FBI está investigando el ciberataque contra Google que permitió a los piratas informáticos robar código de dos modelos de IA Gemini lanzados recientemente. Citando a \"una persona familiarizada con el asunto\", el Financial Times informa que Google está trabajando con la agencia para resolver el incidente.",
+  "date": "2026-12-30T14:28:47+00:00",
+  "es": true
+ },
+ {
+  "id": "https://www.theverge.com/?p=1063028",
+  "title": "Nvidia financió una explosión de empresas de inteligencia artificial y ahora podría dejarlas en el aire",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+  "source": "The Verge IA",
+  "summary": "Neoclouds, las empresas que compran chips de Nvidia y alquilan la computadora a empresas que desarrollan y ejecutan modelos de inteligencia artificial, están preparadas para un 2027 tumultuoso. La industria se construyó con un gran apoyo de Nvidia. El fabricante de chips ha invertido en neonubes como CoreWeave, Crusoe,",
+  "date": "2026-12-30T13:00:00+00:00",
+  "es": true
+ },
+ {
+  "id": "https://www.theverge.com/?p=1061417",
+  "title": "El año en que la IA lo hackeó todo",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+  "source": "The Verge IA",
+  "summary": "2026 fue el año del Fibermaxxing, la omnipresencia de Robert Pattinson y el campeonato histórico de los Knicks. También fue, sin duda, el año de los desastres de seguridad de la IA y de las personas que intentaron detenerlos. A partir de abril, los problemas de ciberseguridad de la IA se produjeron de forma rápida y furiosa, con",
+  "date": "2026-12-30T12:00:00+00:00",
+  "es": true
+ },
+ {
+  "id": "https://www.theverge.com/?p=1063485",
+  "title": "Google incorpora otra característica de Pixel AI que promocionó en el lanzamiento",
+  "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+  "source": "The Verge IA",
+  "summary": "Después de hacer su debut en el Pixel 10 el año pasado, Google ahora está eliminando la función Camera Coach que está diseñada para ayudarte a tomar mejores fotografías. En un correo electrónico enviado a los usuarios de Pixel, Google dice que Camera Coach se eliminará automáticamente de la aplicación Cámara en Pixel 10 y Pixel 11.",
+  "date": "2026-12-30T11:00:48+00:00",
+  "es": true
+ },
+ {
   "id": "https://www.theverge.com/?p=1063402",
   "title": "El jefe de IA de Meta llamó a los humanos \"estúpidos\" y predijo una sociedad post-IA donde los humanos no trabajarán",
   "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
@@ -1311,42 +1347,6 @@
   "source": "MIT Technology Review IA",
   "summary": "Cada vez que hablo con el científico jefe de OpenAI, Jakub Pachocki, parece más preocupado por el futuro que la vez anterior. “El escenario que más me preocupa es que entremos en una carrera armamentista en materia de IA”, me dijo el martes pasado. “Me preocupa que el desarrollo desenfrenado",
   "date": "2026-12-07T11:21:08+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/harness-adapters-for-all",
-  "title": "Adaptadores de arnés para todos, ¡ahora!",
-  "link": "https://huggingface.co/blog/harness-adapters-for-all",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-12-07T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-  "title": "Ash: un modelo líder de IA física creado para el borde",
-  "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-12-04T15:30:06+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/qwen4",
-  "title": "Bienvenido Qwen 4: Inteligencia de vanguardia en el dispositivo",
-  "link": "https://huggingface.co/blog/qwen4",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-12-04T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-  "title": "Presentación de instrucciones a mitad de conversación en la API de Gemini",
-  "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-  "source": "Google AI",
-  "summary": "Vista previa de cambios de herramientas y instrucciones en mitad de una conversación",
-  "date": "2026-12-03T18:00:00+00:00",
   "es": true
  }
 ]
