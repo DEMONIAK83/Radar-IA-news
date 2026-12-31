@@ -1,5 +1,14 @@
 [
  {
+  "id": "https://www.theverge.com/?p=1057753",
+  "title": "El mayor juego de poder de 2026",
+  "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+  "source": "The Verge IA",
+  "summary": "A principios de año, se esperaba que el nuevo centro de datos de IA de Meta en la zona rural de Luisiana consumiera el triple de la cantidad de electricidad anual que utiliza la ciudad de Nueva Orleans. La empresa de servicios públicos local Entergy tenía la intención de construir tres nuevas plantas de gas para satisfacer las demandas de energía de los $27 mil millones p.",
+  "date": "2026-12-31T12:00:00+00:00",
+  "es": true
+ },
+ {
   "id": "https://www.theverge.com/?p=1063534",
   "title": "El FBI está investigando la violación del código de inteligencia artificial Gemini de Google",
   "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
@@ -1338,15 +1347,6 @@
   "source": "Google AI",
   "summary": "Cuadros abstractos que se cruzan",
   "date": "2026-12-07T18:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://www.technologyreview.com/?p=1151253",
-  "title": "Científico jefe de OpenAI: “Debemos establecer un punto de parada”",
-  "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-  "source": "MIT Technology Review IA",
-  "summary": "Cada vez que hablo con el científico jefe de OpenAI, Jakub Pachocki, parece más preocupado por el futuro que la vez anterior. “El escenario que más me preocupa es que entremos en una carrera armamentista en materia de IA”, me dijo el martes pasado. “Me preocupa que el desarrollo desenfrenado",
-  "date": "2026-12-07T11:21:08+00:00",
   "es": true
  }
 ]
