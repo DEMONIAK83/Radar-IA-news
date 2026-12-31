@@ -1,5 +1,14 @@
 [
  {
+  "id": "https://huggingface.co/blog/agentic-resource-discovery",
+  "title": "Agentic Resource Discovery 1.0 y Banyan: conectando agentes con los datos abiertos del mundo",
+  "link": "https://huggingface.co/blog/agentic-resource-discovery",
+  "source": "Hugging Face",
+  "summary": "",
+  "date": "2026-12-30T00:00:00+00:00",
+  "es": true
+ },
+ {
   "id": "https://www.theverge.com/?p=1057753",
   "title": "El mayor juego de poder de 2026",
   "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
@@ -1338,15 +1347,6 @@
   "source": "MIT Technology Review IA",
   "summary": "Esta historia apareció originalmente en The Algorithm, nuestro boletín semanal sobre IA. Para recibir primero historias como esta en su bandeja de entrada, regístrese aquí. La criptografía, que oculta datos confidenciales como información bancaria y secretos de estado detrás de matemáticas extremadamente difíciles, es algo que rara vez se escucha.",
   "date": "2026-12-07T18:28:21+00:00",
-  "es": true
- },
- {
-  "id": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-  "title": "Únase al nuevo intensivo de evaluación de IA de Google y Kaggle",
-  "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-  "source": "Google AI",
-  "summary": "Cuadros abstractos que se cruzan",
-  "date": "2026-12-07T18:00:00+00:00",
   "es": true
  }
 ]
