@@ -1,5 +1,23 @@
 [
  {
+  "id": "https://www.theverge.com/?p=1063985",
+  "title": "Anthropic dice que envió \"involuntariamente\" datos de chat y ubicación a un tercero",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+  "source": "The Verge IA",
+  "summary": "Anthropic dijo que \"sin querer\" envió títulos de chat de Claude y datos de ubicación a la plataforma de prevención de fraude de terceros, Sift, durante más de dos años. En una actualización del viernes, Anthropic escribió que \"Sift no necesita todos estos datos y no deberíamos haberlos enviado\", como informó EA.",
+  "date": "2027-01-01T16:56:47+00:00",
+  "es": true
+ },
+ {
+  "id": "https://www.theverge.com/?p=1062472",
+  "title": "Conozca las nuevas leyes tecnológicas de 2027",
+  "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+  "source": "The Verge IA",
+  "summary": "A partir de hoy, los usuarios de inteligencia artificial y redes sociales en muchos estados viven bajo nuevas reglas destinadas a limitar los peligros para la salud mental en línea, el aumento de los costos de energía, las falsificaciones profundas de inteligencia artificial no divulgadas y más. Las leyes incluyen prohibiciones de feeds algorítmicos en redes sociales para niños, exigencias de transparencia para los fr.",
+  "date": "2027-01-01T13:00:00+00:00",
+  "es": true
+ },
+ {
   "id": "https://huggingface.co/blog/agentic-resource-discovery",
   "title": "Agentic Resource Discovery 1.0 y Banyan: conectando agentes con los datos abiertos del mundo",
   "link": "https://huggingface.co/blog/agentic-resource-discovery",
@@ -1329,24 +1347,6 @@
   "source": "MIT Technology Review IA",
   "summary": "Niantic Spatial ha presentado Vega, un modelo de inteligencia artificial que puede convertir fotografías y datos de sensores en un mapa 3D preciso del mundo real mucho más rápido de lo que era posible anteriormente. La compañía, una filial de Niantic, que creó el popular juego móvil Pokémon Go, dice que el modelo ayudará",
   "date": "2026-12-08T17:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://huggingface.co/blog/ssh-post-quantum",
-  "title": "SSH poscuántico en el Hub",
-  "link": "https://huggingface.co/blog/ssh-post-quantum",
-  "source": "Hugging Face",
-  "summary": "",
-  "date": "2026-12-08T00:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://www.technologyreview.com/?p=1151431",
-  "title": "El susto de la criptografía de la IA expuso un problema de comunicación que no va a desaparecer",
-  "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-  "source": "MIT Technology Review IA",
-  "summary": "Esta historia apareció originalmente en The Algorithm, nuestro boletín semanal sobre IA. Para recibir primero historias como esta en su bandeja de entrada, regístrese aquí. La criptografía, que oculta datos confidenciales como información bancaria y secretos de estado detrás de matemáticas extremadamente difíciles, es algo que rara vez se escucha.",
-  "date": "2026-12-07T18:28:21+00:00",
   "es": true
  }
 ]
