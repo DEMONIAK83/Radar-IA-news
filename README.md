@@ -2,6 +2,8 @@
 
 ### 🌍 Noticias de inteligencia artificial de todo el mundo, en tu idioma
 ### 🌍 Artificial intelligence news from all over the world, in your language
+### ⚡ Noticias de IA en tiempo real: en cuanto se publica una noticia en cualquier parte del mundo, la tienes automáticamente en tu móvil, en tu idioma
+### ⚡ Real-time AI news: as soon as a story is published anywhere in the world, it arrives automatically on your phone, in your language
 
 [![Descargar V3](https://img.shields.io/badge/⬇️_Descargar_Radar_IA_News_V3-Android-00bcd4?style=for-the-badge)](https://github.com/DEMONIAK83/Radar-IA-news/releases/download/v3.0/Radar-IA-News-V3.apk)
 [![Versión](https://img.shields.io/badge/Versi%C3%B3n-3.0_multilenguaje-ff1744?style=for-the-badge)](https://github.com/DEMONIAK83/Radar-IA-news/releases/tag/v3.0)
@@ -26,13 +28,14 @@
 
 ### ✨ Qué hace la app
 
+- ⚡ **En tiempo real:** en cuanto se publica una noticia de IA en cualquier parte del mundo, llega automáticamente a tu móvil y te avisa con una notificación en tu idioma.
+
 - 📰 **Noticias de IA de todo el mundo** de 23 fuentes verificadas: OpenAI, Google AI, DeepMind, The Verge, TechCrunch, MIT Technology Review, arXiv y más.
 - 🌐 **Botón de traducir multilenguaje:** elige entre 113 idiomas y los titulares, resúmenes y notificaciones se traducen automáticamente a tu idioma.
 - 🇪🇸 **En español por defecto:** si no tocas nada, todo te sale en castellano de España.
 - 🔔 **Notificaciones** de noticias nuevas, activables y desactivables, en tu idioma.
 - ⭐ **Favoritos, buscador y filtros** por tema: modelos, robots, empresas e investigación.
 - 📖 **Lector interno** con botón «Traducir página» a tu idioma.
-- ⚡ **Actualización inmediata** al abrir y comprobación en segundo plano cada 15 minutos.
 - 🔒 **Sin rastreadores** y sin cuenta: instalas y a leer.
 
 ### 🗂️ Historial de versiones
@@ -67,13 +70,14 @@
 
 ### ✨ What the app does
 
+- ⚡ **Real time:** as soon as an AI story is published anywhere in the world, it arrives automatically on your phone with a notification in your language.
+
 - 📰 **AI news from all over the world** from 23 verified sources: OpenAI, Google AI, DeepMind, The Verge, TechCrunch, MIT Technology Review, arXiv and more.
 - 🌐 **Multilanguage translate button:** choose from 113 languages and headlines, summaries and notifications are automatically translated into your language.
 - 🇪🇸 **Spanish by default:** if you change nothing, everything shows in Spanish from Spain.
 - 🔔 **Notifications** for new stories, on/off switch, in your language.
 - ⭐ **Favorites, search and topic filters:** models, robots, companies and research.
 - 📖 **Built-in reader** with a "Translate page" button into your language.
-- ⚡ **Instant refresh** on open and background checks every 15 minutes.
 - 🔒 **No trackers** and no account needed: install and start reading.
 
 ### 🗂️ Version history
