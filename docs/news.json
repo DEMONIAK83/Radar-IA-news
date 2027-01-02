@@ -1,11 +1,12 @@
 [
  {
   "id": "https://www.theverge.com/?p=1064085",
-  "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+  "title": "Plaud dice que un hacker pudo haber accedido a sus grabaciones y conversaciones privadas",
   "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
   "source": "The Verge IA",
-  "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the mo",
-  "date": "2027-01-01T21:08:31+00:00"
+  "summary": "¿Alguien te ha grabado alguna vez con una grabadora de voz Plaud AI? Es posible que un hacker tenga ahora una grabación, transcripción y/o un resumen completo de IA de lo que dijiste. Plaud acaba de anunciar una violación de datos, en la que un pirata informático accedió a los datos. Plaud es uno de los mo",
+  "date": "2027-01-01T21:08:31+00:00",
+  "es": true
  },
  {
   "id": "https://www.theverge.com/?p=1063985",
