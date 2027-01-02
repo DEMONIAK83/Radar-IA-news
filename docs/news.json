@@ -1,5 +1,13 @@
 [
  {
+  "id": "https://www.theverge.com/?p=1064085",
+  "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+  "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+  "source": "The Verge IA",
+  "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the mo",
+  "date": "2027-01-01T21:08:31+00:00"
+ },
+ {
   "id": "https://www.theverge.com/?p=1063985",
   "title": "Anthropic dice que envió \"involuntariamente\" datos de chat y ubicación a un tercero",
   "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
@@ -1337,15 +1345,6 @@
   "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
   "source": "Google AI",
   "summary": "Revise sus resultados de 2026 con Ask Advisor en Google Analytics. Utilice conocimientos conversacionales de Gemini para diagnosticar el rendimiento. Obtenga los detalles.",
-  "date": "2026-12-08T17:00:00+00:00",
-  "es": true
- },
- {
-  "id": "https://www.technologyreview.com/?p=1151617",
-  "title": "El creador de Pokémon Go ha creado un modelo de IA que refleja el mundo real",
-  "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-  "source": "MIT Technology Review IA",
-  "summary": "Niantic Spatial ha presentado Vega, un modelo de inteligencia artificial que puede convertir fotografías y datos de sensores en un mapa 3D preciso del mundo real mucho más rápido de lo que era posible anteriormente. La compañía, una filial de Niantic, que creó el popular juego móvil Pokémon Go, dice que el modelo ayudará",
   "date": "2026-12-08T17:00:00+00:00",
   "es": true
  }
